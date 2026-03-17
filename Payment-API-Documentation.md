@@ -1,43 +1,39 @@
 ## 📌 API Overview
+
 The Payment API enables developers to process payments, retrieve payment details, and manage transaction records through RESTful endpoints.  
 It supports:
-- Creating a payment  
-- Retrieving payment status  
-- Listing transactions  
-- Handling payment errors  
+
+- Creating a payment
+- Retrieving payment status
+- Listing transactions
+- Handling payment errors
 
 All requests and responses use JSON format.
 
 ---
 
 ## 🌐 Base URL
-`
-https://api.mycompany.com/v1
-`
+
+`https://api.mycompany.com/v1`
 All endpoints are relative to this base URL.  
 Example:  
-`
-https://api.mycompany.com/v1/payments
-`
+`https://api.mycompany.com/v1/payments`
 
 ---
 
 ## 🔑 Authentication
+
 The API uses Bearer Token Authentication.  
 Include the token in the Authorization header.
 
 Example:
-`
-Authorization: Bearer YOURAPITOKEN
-`
+`Authorization: Bearer YOURAPITOKEN`
 
 Request Header Example:
-`
-GET /payments HTTP/1.1
+`GET /payments HTTP/1.1
 Host: [api.mycompany.com](http://api.mycompany.com/)
 Authorization: Bearer YOURAPITOKEN
-Content-Type: application/json
-`
+Content-Type: application/json`
 
 ---
 
@@ -46,9 +42,7 @@ Content-Type: application/json
 ### 1. Create Payment
 
 **Endpoint:**  
-`
-POST /payments
-`
+`POST /payments`
 
 **Request Body:**
 
@@ -63,12 +57,12 @@ POST /payments
 
 **Request Parameters:**
 
-| Field          | Type     | Description                                |
-|----------------|----------|--------------------------------------------|
-| amount         | integer  | Payment amount in cents                    |
-| currency       | string   | Currency code (USD, INR, EUR)              |
-| customer_id    | string   | Unique identifier for customer             |
-| paymentmethod | string   | Payment method (card, wallet, banktransfer)|
+| Field         | Type    | Description                                 |
+| ------------- | ------- | ------------------------------------------- |
+| amount        | integer | Payment amount in cents                     |
+| currency      | string  | Currency code (USD, INR, EUR)               |
+| customer_id   | string  | Unique identifier for customer              |
+| paymentmethod | string  | Payment method (card, wallet, banktransfer) |
 
 **Example cURL Request:**
 
@@ -102,15 +96,13 @@ curl -X POST https://api.mycompany.com/v1/payments \
 
 **Endpoint:**
 
-`
-GET /payments/{payment_id}
-`
+`GET /payments/{payment_id}`
 
 **Path Parameters:**
 
-| Parameter   | Type   | Description                     |
-|-------------|--------|---------------------------------|
-| payment_id  | string | Unique identifier of the payment |
+| Parameter  | Type   | Description                      |
+| ---------- | ------ | -------------------------------- |
+| payment_id | string | Unique identifier of the payment |
 
 **Example Request:**
 
@@ -136,18 +128,16 @@ curl -X GET https://api.mycompany.com/v1/payments/pay_789123 \
 
 ## 3. List Payments
 
-**Endpoint:** 
- 
-`
-GET /payments
-`
+**Endpoint:**
+
+`GET /payments`
 
 **Query Parameters:**
 
-| Parameter | Type     | Description                  |
-|-----------|----------|------------------------------|
-| limit     | integer  | Number of records to return  |
-| offset    | integer  | Pagination offset            |
+| Parameter | Type    | Description                 |
+| --------- | ------- | --------------------------- |
+| limit     | integer | Number of records to return |
+| offset    | integer | Pagination offset           |
 
 **Example Request:**
 
@@ -180,16 +170,17 @@ curl -X GET "https://api.mycompany.com/v1/payments?limit=10&offset=0" \
 ---
 
 ## ⚠️ Error Codes
+
 The API returns standard HTTP response codes:
 
-| Status Code | Meaning                  |
-|-------------|--------------------------|
-| 200         | Request successful       |
-| 201         | Resource created         |
-| 400         | Bad request              |
-| 401         | Unauthorized             |
-| 404         | Resource not found       |
-| 500         | Internal server error    |
+| Status Code | Meaning               |
+| ----------- | --------------------- |
+| 200         | Request successful    |
+| 201         | Resource created      |
+| 400         | Bad request           |
+| 401         | Unauthorized          |
+| 404         | Resource not found    |
+| 500         | Internal server error |
 
 **Error Response Example:**
 
@@ -208,22 +199,20 @@ The API returns standard HTTP response codes:
 
 To ensure fair usage, the API enforces rate limits:
 
-| Limit                | Value |
-|-----------------------|-------|
-| Requests per minute   | 100   |
-| Requests per hour     | 5000  |
+| Limit               | Value |
+| ------------------- | ----- |
+| Requests per minute | 100   |
+| Requests per hour   | 5000  |
 
 If the limit is exceeded, the API returns:
-`
-429 Too Many Requests
-`
+`429 Too Many Requests`
 
 ---
 
 ## ✅ Best Practices
 
-- Always use HTTPS for secure communication  
-- Store API tokens securely  
-- Implement retry logic for transient failures  
+- Always use HTTPS for secure communication
+- Store API tokens securely
+- Implement retry logic for transient failures
 - Handle error responses properly  
-`
+  `
