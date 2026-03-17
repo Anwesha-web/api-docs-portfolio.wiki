@@ -1,5 +1,3 @@
-# Stripe API Documentation
-
 ## Introduction
 
 Stripe is a payment processing platform that enables businesses to accept and manage online payments. The Stripe API allows developers to integrate payment functionality into applications, websites, and online stores.
