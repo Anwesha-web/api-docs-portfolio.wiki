@@ -49,10 +49,10 @@ Include your API key in the request header.
 
 **Example Request:**
 
-`bash
+```bash
 curl https://api.mycompany.com/v1/refunds \
 -H "Authorization: Bearer YOURAPIKEY"
-`
+```
 
 🔑 Obtaining an API Key
 
@@ -83,7 +83,7 @@ Step 2 — Send Refund Request
 
 **Example Request:**
 
-`bash
+```bash
 curl -X POST https://api.mycompany.com/v1/refunds \
 -H "Authorization: Bearer YOURAPIKEY" \
 -H "Content-Type: application/json" \
@@ -92,18 +92,18 @@ curl -X POST https://api.mycompany.com/v1/refunds \
  "amount": 1500,
  "reason": "product_return"
 }'
-`
+```
 
 **Example Response:**
 
-`json
+```json
 {
  "refundid": "ref123456",
  "paymentid": "pay987654",
  "status": "processed",
  "amount": 1500
 }
-`
+```
 
 ---
 
@@ -117,14 +117,14 @@ curl -X POST https://api.mycompany.com/v1/refunds \
 
 **Response Example:**
 
-`json
+```json
 {
   "refundid": "ref123456",
   "status": "processed",
   "amount": 1500,
   "paymentid": "pay987654"
 }
-`
+```
 
 ---
 
@@ -136,7 +136,7 @@ curl -X POST https://api.mycompany.com/v1/refunds \
 
 **Response Example:**
 
-`json
+```json
 {
   "refundid": "ref123456",
   "paymentid": "pay987654",
@@ -144,7 +144,7 @@ curl -X POST https://api.mycompany.com/v1/refunds \
   "amount": 1500,
   "reason": "product_return"
 }
-`
+```
 
 ---
 
@@ -156,7 +156,7 @@ curl -X POST https://api.mycompany.com/v1/refunds \
 
 **Response Example:**
 
-`json
+```json
 {
   "refunds": [
     {
@@ -173,7 +173,7 @@ curl -X POST https://api.mycompany.com/v1/refunds \
     }
   ]
 }
-`
+```
 
 ---
 
@@ -190,14 +190,14 @@ curl -X POST https://api.mycompany.com/v1/refunds \
 
 Example Error Response:
 
-`json
+```json
 {
  "error": {
   "code": "refundnotallowed",
   "message": "Refund exceeds payment amount"
  }
 }
-`
+```
 
 ---
 
@@ -215,7 +215,7 @@ Webhook Endpoint Example:
 `https://example.com/webhooks/refunds`
 
 Payload Example:
-`json
+```json
 {
   "event": "refund.processed",
   "data": {
@@ -224,7 +224,7 @@ Payload Example:
     "amount": 1500
   }
 }
-`
+```
 
 ---
 
@@ -241,7 +241,7 @@ Exceeded limits return:
 ## 💻 SDK Examples
 
 🐍 Python
-`python
+```python
 import requests
 
 url="https://api.mycompany.com/v1/refunds"
@@ -256,11 +256,11 @@ data={
 }
 response=[requests.post](http://requests.post/)(url,json=data,headers=headers)
 print(response.json())
-`
+```
 
 ## ⚡ JavaScript
 
-`javascript
+```javascript
 const axios=require("axios")
 
 [axios.post](http://axios.post/)(
@@ -274,7 +274,7 @@ reason:"product_return"
 headers:{Authorization:"Bearer YOURAPIKEY"}
 }
 ).then(res=>console.log(res.data))
-`
+```
 
 ---
 
@@ -362,22 +362,24 @@ Changes introduced:
 - 📑 Updated refund response format
 
 🧾 Old response:
-`json
+
+```json
 {
   "refundid": "ref123456",
   "status": "processed"
 }
-`
+```
 
 🧾 New response:
-`json
+
+```json
 {
   "refundid": "ref123456",
   "paymentid": "pay987654",
   "status": "processed",
   "amount": 1500
 }
-`
+```
 
 ---
 
