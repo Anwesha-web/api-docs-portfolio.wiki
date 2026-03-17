@@ -115,12 +115,13 @@ GET /payments/{payment_id}
 | payment_id  | string | Unique identifier of the payment |
 
 **Example Request:**
+
 `bash
 curl -X GET https://api.mycompany.com/v1/payments/pay_789123 \
 -H "Authorization: Bearer YOURAPITOKEN"
 `
 
-** Success Response:**
+**Success Response:**
 `json
 {
   "paymentid": "pay789123",
