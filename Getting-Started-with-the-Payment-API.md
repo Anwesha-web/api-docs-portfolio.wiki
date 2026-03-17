@@ -1,4 +1,4 @@
-Getting Started with the Payment API
+# Getting Started with the Payment API
 
 This guide helps developers quickly integrate and make their first payment request using the Payment API.
 
@@ -10,7 +10,8 @@ By the end of this guide, you will:
 
 ---
 
-Prerequisites
+## Prerequisites
+
 Before using the Payment API, ensure you have the following:
 - Basic knowledge of REST APIs
 - A tool for making HTTP requests (Postman, curl, or any HTTP client)
@@ -19,7 +20,7 @@ Before using the Payment API, ensure you have the following:
 
 ---
 
-Step 1: Create a Developer Account
+### Step 1: Create a Developer Account
 To start using the API, create a developer account:
 1. Visit the developer portal  
 2. Sign up with your email  
@@ -30,12 +31,13 @@ After registration, you can generate your API credentials.
 
 ---
 
-Step 2: Generate an API Key
+### Step 2: Generate an API Key
 Navigate to Dashboard → API Keys:
 - Click Generate New Key
 - Copy the generated API key
 
-Example:
+_**Example:**_
+
 `text
 sktestabc123xyz456
 `
@@ -44,7 +46,8 @@ sktestabc123xyz456
 
 ---
 
-Step 3: Base URL
+### Step 3: Base URL
+
 All API requests must use the following base URL:
 
 `text
@@ -58,7 +61,8 @@ https://api.mycompany.com/v1/payments
 
 ---
 
-Step 4: Authentication
+### Step 4: Authentication
+
 The Payment API uses Bearer Token Authentication.  
 Include your API key in the request header.
 
@@ -69,7 +73,8 @@ Authorization: Bearer sktestabc123xyz456
 
 ---
 
-Step 5: Make Your First API Request
+### Step 5: Make Your First API Request
+
 Create a payment using the Create Payment endpoint.
 
 Endpoint:
@@ -77,7 +82,8 @@ Endpoint:
 POST /payments
 `
 
-Example Request (cURL):
+_**Example Request (cURL):**_
+
 `bash
 curl -X POST https://api.mycompany.com/v1/payments \
 -H "Authorization: Bearer sktestabc123xyz456" \
@@ -90,7 +96,8 @@ curl -X POST https://api.mycompany.com/v1/payments \
 }'
 `
 
-Request Body:
+_**Request Body:**_
+
 `json
 {
   "amount": 1500,
@@ -99,6 +106,7 @@ Request Body:
   "payment_method": "card"
 }
 `
+_**Request parameters**_
 
 | Field | Type | Description |
 |----------------|----------|----------------------------------|
@@ -109,10 +117,12 @@ Request Body:
 
 ---
 
-Step 6: API Response
+### Step 6: API Response
+
 If the request succeeds, the API returns a JSON response.
 
-Example Response:
+_**Example Response:**_
+
 `json
 {
   "paymentid": "pay987654",
@@ -125,21 +135,25 @@ Example Response:
 
 ---
 
-Step 7: Verify Payment Status
+### Step 7: Verify Payment Status
+
 Check the payment status using the Retrieve Payment endpoint.
 
-Endpoint:
+**Endpoint:**
+
 `http
 GET /payments/{payment_id}
 `
 
-Example Request:
+**Example Request:**
+
 `bash
 curl -X GET https://api.mycompany.com/v1/payments/pay_987654 \
 -H "Authorization: Bearer sktestabc123xyz456"
 `
 
-Example Response:
+**Example Response:**
+
 `json
 {
   "paymentid": "pay987654",
@@ -151,7 +165,8 @@ Example Response:
 
 ---
 
-Handling Errors
+## Handling Errors
+
 If the request fails, the API returns an error message.
 
 Example Error Response:
@@ -166,18 +181,19 @@ Example Error Response:
 
 ---
 
-Next Steps
+## Next Steps
+
 Now that you made your first API call, you can explore additional features:
 - Refund payments
 - List transactions
 - Manage customers
 - Set up webhooks for payment notifications
 
-Refer to the API Reference documentation for more details.
+Refer to the API documentation for more details.
 
 ---
 
-Helpful Tools
+## Helpful Tools
 Developers commonly use these tools when testing APIs:
 - Postman
 - curl
