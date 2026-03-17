@@ -48,14 +48,14 @@ Content-Type: application/json
 
 **Request Body:**
 
-`json
+```json
 {
   "amount": 1500,
   "currency": "USD",
   "customerid": "cust12345",
   "payment_method": "card"
 }
-`
+```
 
 **Request Parameters:**
 
