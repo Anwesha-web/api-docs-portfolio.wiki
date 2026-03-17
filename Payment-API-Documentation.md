@@ -1,5 +1,3 @@
-# Payment API Documentation
-
 ## 📌 API Overview
 The Payment API enables developers to process payments, retrieve payment details, and manage transaction records through RESTful endpoints.  
 It supports:
