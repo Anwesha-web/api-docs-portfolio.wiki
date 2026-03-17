@@ -54,7 +54,8 @@ All API requests must use the following base URL:
 https://api.mycompany.com/v1
 `
 
-Example endpoint:
+_**Example endpoint:**_
+
 `text
 https://api.mycompany.com/v1/payments
 `
@@ -66,7 +67,8 @@ https://api.mycompany.com/v1/payments
 The Payment API uses Bearer Token Authentication.  
 Include your API key in the request header.
 
-Example Header:
+_**Example Header:**_
+
 `text
 Authorization: Bearer sktestabc123xyz456
 `
@@ -77,7 +79,8 @@ Authorization: Bearer sktestabc123xyz456
 
 Create a payment using the Create Payment endpoint.
 
-Endpoint:
+_**Endpoint:**_
+
 `http
 POST /payments
 `
@@ -139,20 +142,20 @@ _**Example Response:**_
 
 Check the payment status using the Retrieve Payment endpoint.
 
-**Endpoint:**
+_**Endpoint:**_
 
 `http
 GET /payments/{payment_id}
 `
 
-**Example Request:**
+_**Example Request:**_
 
 `bash
 curl -X GET https://api.mycompany.com/v1/payments/pay_987654 \
 -H "Authorization: Bearer sktestabc123xyz456"
 `
 
-**Example Response:**
+_**Example Response:**_
 
 `json
 {
@@ -169,7 +172,8 @@ curl -X GET https://api.mycompany.com/v1/payments/pay_987654 \
 
 If the request fails, the API returns an error message.
 
-Example Error Response:
+_**Example Error Response:**_
+
 `json
 {
   "error": {
@@ -199,4 +203,3 @@ Developers commonly use these tools when testing APIs:
 - curl
 - Insomnia
 - HTTPie
-`
