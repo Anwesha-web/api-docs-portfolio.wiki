@@ -30,12 +30,11 @@ Use cases:
 https://api.mycompany.com/v1
 `
 
-Example endpoint:
+**Example endpoint:**
+
 `
 https://api.mycompany.com/v1/refunds
 `
-
----
 
 ---
 
@@ -44,7 +43,8 @@ https://api.mycompany.com/v1/refunds
 The Refund API uses Bearer Token Authentication.  
 Include your API key in the request header.
 
-Example Header:
+**Example Header:**
+
 `
 Authorization: Bearer YOURAPIKEY
 `
@@ -304,6 +304,7 @@ Solution:
 ---
 
 📡 Webhook Not Received
+
 Possible Causes:
 - ❌ Incorrect webhook URL  
 - ❌ Firewall blocking requests  
@@ -316,45 +317,68 @@ Solution:
  
 ---
 
-## 📝 Changelog
+## 📜 Changelog
 
-- v1.2 (2026-03-15) → Added webhook support  
-- v1.1 (2026-02-10) → Added partial refunds  
-- v1.0 (2026-01-01) → Initial release  
+This section records all API changes.  
+
+| Version | Date | Changes |
+|---------|------------|----------------------------------|
+| v1.2 | 2026-03-15 | ✨ Added webhook support |
+| v1.1 | 2026-02-10 | 💳 Added partial refund capability |
+| v1.0 | 2026-01-01 | 🚀 Initial API release |
 
 ---
 
-## 📢 Release Notes (v1.2)
+📝 Release Notes
 
-- 📡 Webhook notifications for refund events  
-- ⚡ Improved API performance  
-- 🛡️ Enhanced error messages  
+🔖 Version 1.2
+New features:  
+- 🔔 Added refund webhook events  
+- 🛠️ Improved error messages  
+- ⚡ Performance optimizations for refund processing  
+
+🔖 Version 1.1
+Enhancements:  
+- 💳 Support for partial refunds  
+- ✅ Improved response validation  
 
 ---
 
 ## 🔄 Migration Guide
 
-From v1.0 → v1.1  
-- Added partial refund support  
-- Updated refund response format  
+This guide helps developers migrate between API versions.  
 
-Old:  
+📦 Migrating from v1.0 ➝ v1.1
+
+Changes introduced:  
+- 💳 Partial refunds supported  
+- 📑 Updated refund response format  
+
+🧾 Old response:
 `json
 {
- "refundid": "ref123456",
- "status": "processed"
+  "refundid": "ref123456",
+  "status": "processed"
 }
 `
 
-New:  
+🧾 New response:
 `json
 {
- "refundid": "ref123456",
- "paymentid": "pay987654",
- "status": "processed",
- "amount": 1500
+  "refundid": "ref123456",
+  "paymentid": "pay987654",
+  "status": "processed",
+  "amount": 1500
 }
 `
+
+---
+
+### 🛠️ Migration Steps
+1. 🔄 Update API endpoint version if required  
+2. 🧩 Update response parsing logic  
+3. 📑 Handle additional fields in responses  
+4. 🧪 Test integration in staging environment  
 
 ---
 
