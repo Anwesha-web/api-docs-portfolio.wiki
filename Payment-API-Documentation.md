@@ -43,11 +43,11 @@ Content-Type: application/json
 
 ---
 
-##📍 Endpoints
+## 📍 Endpoints
 
 ### 1. Create Payment
 
-#### Endpoint:  
+Endpoint:  
 `
 POST /payments
 `
