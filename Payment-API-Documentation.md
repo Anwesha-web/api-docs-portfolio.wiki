@@ -68,7 +68,7 @@ Content-Type: application/json
 
 **Example cURL Request:**
 
-`bash
+```bash
 curl -X POST https://api.mycompany.com/v1/payments \
 -H "Authorization: Bearer YOURAPITOKEN" \
 -H "Content-Type: application/json" \
@@ -78,11 +78,11 @@ curl -X POST https://api.mycompany.com/v1/payments \
   "customerid":"cust12345",
   "payment_method":"card"
 }'
-`
+```
 
 **Success Response:**
 
-`json
+```json
 {
   "paymentid": "pay789123",
   "status": "success",
@@ -90,7 +90,7 @@ curl -X POST https://api.mycompany.com/v1/payments \
   "currency": "USD",
   "created_at": "2026-03-16T10:45:00Z"
 }
-`
+```
 
 ---
 
@@ -108,14 +108,14 @@ curl -X POST https://api.mycompany.com/v1/payments \
 
 **Example Request:**
 
-`bash
+```bash
 curl -X GET https://api.mycompany.com/v1/payments/pay_789123 \
 -H "Authorization: Bearer YOURAPITOKEN"
-`
+```
 
 **Success Response:**
 
-`json
+```json
 {
   "paymentid": "pay789123",
   "amount": 1500,
@@ -124,7 +124,7 @@ curl -X GET https://api.mycompany.com/v1/payments/pay_789123 \
   "customerid": "cust12345",
   "created_at": "2026-03-16T10:45:00Z"
 }
-`
+```
 
 ---
 
@@ -143,14 +143,14 @@ curl -X GET https://api.mycompany.com/v1/payments/pay_789123 \
 
 **Example Request:**
 
-`bash
+```bash
 curl -X GET "https://api.mycompany.com/v1/payments?limit=10&offset=0" \
 -H "Authorization: Bearer YOURAPITOKEN"
-`
+```
 
 **Example Response:**
 
-`json
+```json
 {
   "payments": [
     {
@@ -167,7 +167,7 @@ curl -X GET "https://api.mycompany.com/v1/payments?limit=10&offset=0" \
     }
   ]
 }
-`
+```
 
 ---
 
@@ -186,14 +186,14 @@ The API returns standard HTTP response codes:
 
 **Error Response Example:**
 
-`json
+```json
 {
   "error": {
     "code": "invalid_request",
     "message": "Amount must be greater than zero"
   }
 }
-`
+```
 
 ---
 
