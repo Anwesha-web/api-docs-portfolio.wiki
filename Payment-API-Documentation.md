@@ -47,7 +47,7 @@ Content-Type: application/json
 
 ### 1. Create Payment
 
-Endpoint:  
+**Endpoint:**  
 `
 POST /payments
 `
