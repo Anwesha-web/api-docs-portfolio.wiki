@@ -1,4 +1,4 @@
-# Getting Started with the Payment API
+# Overview
 
 This guide helps developers quickly integrate and make their first payment request using the Payment API.
 
