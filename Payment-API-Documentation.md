@@ -1,6 +1,6 @@
-# # Payment API Documentation
+# Payment API Documentation
 
-## ## 📌 API Overview
+## 📌 API Overview
 The Payment API enables developers to process payments, retrieve payment details, and manage transaction records through RESTful endpoints.  
 It supports:
 - Creating a payment  
@@ -12,7 +12,7 @@ All requests and responses use JSON format.
 
 ---
 
-## ## 🌐 Base URL
+## 🌐 Base URL
 `
 https://api.mycompany.com/v1
 `
@@ -24,7 +24,7 @@ https://api.mycompany.com/v1/payments
 
 ---
 
-🔑 Authentication
+## 🔑 Authentication
 The API uses Bearer Token Authentication.  
 Include the token in the Authorization header.
 
@@ -43,10 +43,11 @@ Content-Type: application/json
 
 ---
 
-📍 Endpoints
+##📍 Endpoints
 
-1. Create Payment
-Endpoint:  
+### 1. Create Payment
+
+#### Endpoint:  
 `
 POST /payments
 `
@@ -61,7 +62,7 @@ Request Body:
 }
 `
 
-Request Parameters:
+#### Request Parameters:
 
 | Field          | Type     | Description                                |
 |----------------|----------|--------------------------------------------|
@@ -83,7 +84,7 @@ curl -X POST https://api.mycompany.com/v1/payments \
 }'
 `
 
-Success Response:
+ Success Response:
 `json
 {
   "paymentid": "pay789123",
@@ -96,7 +97,7 @@ Success Response:
 
 ---
 
-2. Retrieve Payment Details
+### 2. Retrieve Payment Details
 Endpoint:  
 `
 GET /payments/{payment_id}
