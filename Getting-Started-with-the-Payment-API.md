@@ -38,9 +38,9 @@ Navigate to Dashboard → API Keys:
 
 _**Example:**_
 
-`text
+```text
 sktestabc123xyz456
-`
+```
 
 > ⚠️ Store your API key securely. Never expose it in public repositories.
 
@@ -50,9 +50,9 @@ sktestabc123xyz456
 
 All API requests must use the following base URL:
 
-`text
+```text
 https://api.mycompany.com/v1
-`
+```
 
 _**Example endpoint:**_
 
@@ -69,9 +69,9 @@ Include your API key in the request header.
 
 _**Example Header:**_
 
-`text
+```text
 Authorization: Bearer sktestabc123xyz456
-`
+```
 
 ---
 
