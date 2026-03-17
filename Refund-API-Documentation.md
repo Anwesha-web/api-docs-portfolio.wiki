@@ -49,7 +49,8 @@ Include your API key in the request header.
 Authorization: Bearer YOURAPIKEY
 `
 
-Example Request:
+**Example Request:**
+
 `bash
 curl https://api.mycompany.com/v1/refunds \
 -H "Authorization: Bearer YOURAPIKEY"
@@ -61,7 +62,8 @@ curl https://api.mycompany.com/v1/refunds \
 3. Generate a new key  
 4. Copy & securely store the key  
 
-Example:
+**Example:**
+
 `
 sktestabc123xyz456
 `
@@ -72,18 +74,22 @@ sktestabc123xyz456
 
 Step 1 — Identify Payment
 Refunds must reference an existing payment.  
-Example payment ID:  
+**Example payment ID:**
+  
 `
 pay_987654
 `
 
 Step 2 — Send Refund Request
-Endpoint:  
+
+**Endpoint:**  
+
 `
 POST /refunds
 `
 
-Example Request:  
+**Example Request:**
+  
 `bash
 curl -X POST https://api.mycompany.com/v1/refunds \
 -H "Authorization: Bearer YOURAPIKEY" \
@@ -95,7 +101,8 @@ curl -X POST https://api.mycompany.com/v1/refunds \
 }'
 `
 
-Example Response:  
+**Example Response:**
+
 `json
 {
  "refundid": "ref123456",
@@ -109,13 +116,16 @@ Example Response:
 
 ## 📖 API Reference
 
-📝 Create Refund
-Endpoint:
+### 📝 Create Refund
+
+**Endpoint:**
+
 `
 POST /refunds
 `
 
-Response Example:
+**Response Example:**
+
 `json
 {
   "refundid": "ref123456",
@@ -127,13 +137,16 @@ Response Example:
 
 ---
 
-🔍 Retrieve Refund
-Endpoint:
+### 🔍 Retrieve Refund
+
+**Endpoint:**
+
 `
 GET /refunds/{refund_id}
 `
 
-Response Example:
+**Response Example:**
+
 `json
 {
   "refundid": "ref123456",
@@ -146,13 +159,16 @@ Response Example:
 
 ---
 
-📋 List Refunds
-Endpoint:
+### 📋 List Refunds
+
+**Endpoint:**
+
 `
 GET /refunds
 `
 
-Response Example:
+**Response Example:**
+
 `json
 {
   "refunds": [
