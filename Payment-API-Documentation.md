@@ -73,6 +73,7 @@ POST /payments
 | paymentmethod | string   | Payment method (card, wallet, banktransfer)|
 
 **Example cURL Request:**
+
 `bash
 curl -X POST https://api.mycompany.com/v1/payments \
 -H "Authorization: Bearer YOURAPITOKEN" \
