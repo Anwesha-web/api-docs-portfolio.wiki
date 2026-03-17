@@ -4,6 +4,11 @@ The Refund API enables developers to:
 - 📊 Retrieve refund details  
 - 📡 Track refund processing status  
 
+This API supports:
+- Customer returns  
+- Transaction corrections  
+- Charge reversals  
+
 Use cases:  
 🛒 E-commerce • 💼 Payment platforms • 🔄 Subscription services  
 
@@ -21,56 +26,46 @@ Use cases:
 
 ---
 
-## 🏗️ Architecture Overview
+## 🌐 Base URL
 
-`text
-+-------------------+
-| Client App |
-| (Web / Mobile) |
-+---------+---------+
-          |
-          | API Request
-          |
-+---------v---------+
-| API Gateway |
-| Authentication |
-| Rate Limiting |
-+---------+---------+
-          |
-          |
-+---------v---------+
-| Refund Service |
-| Business Logic |
-| Validation |
-+---------+---------+
-          |
-          |
-+---------v---------+
-| Payment Database |
-| Transaction Data |
-+---------+---------+
-          |
-          |
-+---------v---------+
-| Webhook Service |
-| Event Notification|
-+---------+---------+
-          |
-          |
-+---------v---------+
-| Merchant System |
-| Refund Updates |
-+-------------------+
+`
+https://api.mycompany.com/v1
+`
+
+Example endpoint:
+`
+https://api.mycompany.com/v1/refunds
 `
 
 ---
 
-## 🔑 Authentication Guide
-Uses Bearer Token Authentication.  
-Include your API key in the request header:  
+---
 
+## 🔑 Authentication Guide
+
+The Refund API uses Bearer Token Authentication.  
+Include your API key in the request header.
+
+Example Header:
 `
 Authorization: Bearer YOURAPIKEY
+`
+
+Example Request:
+`bash
+curl https://api.mycompany.com/v1/refunds \
+-H "Authorization: Bearer YOURAPIKEY"
+`
+
+🔑 Obtaining an API Key
+1. Log in to the Developer Dashboard  
+2. Navigate to API Keys  
+3. Generate a new key  
+4. Copy & securely store the key  
+
+Example:
+`
+sktestabc123xyz456
 `
 
 ---
