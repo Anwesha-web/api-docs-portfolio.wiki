@@ -149,6 +149,7 @@ GET /payments
 | offset    | integer  | Pagination offset            |
 
 **Example Request:**
+
 `bash
 curl -X GET "https://api.mycompany.com/v1/payments?limit=10&offset=0" \
 -H "Authorization: Bearer YOURAPITOKEN"
