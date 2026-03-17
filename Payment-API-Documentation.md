@@ -72,7 +72,7 @@ POST /payments
 | customer_id    | string   | Unique identifier for customer             |
 | paymentmethod | string   | Payment method (card, wallet, banktransfer)|
 
-Example cURL Request:
+**Example cURL Request:**
 `bash
 curl -X POST https://api.mycompany.com/v1/payments \
 -H "Authorization: Bearer YOURAPITOKEN" \
@@ -133,7 +133,7 @@ curl -X GET https://api.mycompany.com/v1/payments/pay_789123 \
 
 ---
 
-3. List Payments
+## 3. List Payments
 
 **Endpoint:**  
 `
