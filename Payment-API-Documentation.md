@@ -122,6 +122,7 @@ curl -X GET https://api.mycompany.com/v1/payments/pay_789123 \
 `
 
 **Success Response:**
+
 `json
 {
   "paymentid": "pay789123",
