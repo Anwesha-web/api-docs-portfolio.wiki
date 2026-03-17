@@ -85,7 +85,7 @@ curl -X POST https://api.mycompany.com/v1/payments \
 }'
 `
 
-** Success Response:**
+**Success Response:**
 
 `json
 {
@@ -101,7 +101,8 @@ curl -X POST https://api.mycompany.com/v1/payments \
 
 ### 2. Retrieve Payment Details
 
-**Endpoint: ** 
+**Endpoint:**
+
 `
 GET /payments/{payment_id}
 `
