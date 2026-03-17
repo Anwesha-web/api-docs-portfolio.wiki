@@ -14,8 +14,6 @@ Use cases:
 
 ✨ Built on RESTful principles with JSON request/response bodies.  
 
----
-
 ✨ Key Features
 - 🔄 Create refunds for completed payments  
 - 📊 Retrieve refund status  
@@ -111,28 +109,68 @@ Example Response:
 
 ## 📖 API Reference
 
-🔄 Create Refund
+📝 Create Refund
+Endpoint:
 `
 POST /refunds
 `
 
-📌 Retrieve Refund
+Response Example:
+`json
+{
+  "refundid": "ref123456",
+  "status": "processed",
+  "amount": 1500,
+  "paymentid": "pay987654"
+}
+`
+
+---
+
+🔍 Retrieve Refund
+Endpoint:
 `
 GET /refunds/{refund_id}
 `
 
-Example:  
-`bash
-curl -X GET https://api.mycompany.com/v1/refunds/ref_123456 \
--H "Authorization: Bearer YOURAPIKEY"
+Response Example:
+`json
+{
+  "refundid": "ref123456",
+  "paymentid": "pay987654",
+  "status": "processed",
+  "amount": 1500,
+  "reason": "product_return"
+}
 `
 
+---
+
 📋 List Refunds
+Endpoint:
 `
 GET /refunds
 `
 
-Supports pagination with limit and offset.  
+Response Example:
+`json
+{
+  "refunds": [
+    {
+      "refundid": "ref123456",
+      "paymentid": "pay987654",
+      "status": "processed",
+      "amount": 1500
+    },
+    {
+      "refundid": "ref654321",
+      "paymentid": "pay456789",
+      "status": "pending",
+      "amount": 1000
+    }
+  ]
+}
+`
 
 ---
 
@@ -160,24 +198,29 @@ Example Error Response:
 ---
 
 ## 📡 Webhooks Guide
+Webhooks notify your app when refund events occur.
 
-Supported events:  
-- refund.created  
-- refund.processed  
-- refund.failed  
+Events
+- 🟢 refund.created  
+- 🟡 refund.processed  
+- 🔴 refund.failed  
 
-Example Payload:  
-`json
-{
- "event": "refund.processed",
- "data": {
-  "refundid": "ref123456",
-  "paymentid": "pay987654",
-  "amount": 1500
- }
-}
+Webhook Endpoint Example:
+`
+https://example.com/webhooks/refunds
 `
 
+Payload Example:
+`json
+{
+  "event": "refund.processed",
+  "data": {
+    "refundid": "ref123456",
+    "paymentid": "pay987654",
+    "amount": 1500
+  }
+}
+`
 ---
 
 ## 📊 Rate Limits
@@ -233,10 +276,44 @@ const axios=require("axios")
 
 ## 🛠️ Troubleshooting
 
-- 401 Unauthorized → Verify API key & header format  
-- refundnotallowed → Ensure refund ≤ payment amount  
-- Webhook not received → Check URL, firewall, server logs  
+This section helps developers resolve common integration issues.
 
+---
+
+🔑 Authentication Error
+Problem:
+`
+401 Unauthorized
+`
+
+Solution:
+- ✅ Verify API key  
+- ✅ Ensure Authorization header format is correct  
+
+---
+
+💸 Invalid Refund Amount
+Problem:
+`
+refundnotallowed
+`
+
+Solution:
+- ✅ Ensure refund amount does not exceed original payment  
+
+---
+
+📡 Webhook Not Received
+Possible Causes:
+- ❌ Incorrect webhook URL  
+- ❌ Firewall blocking requests  
+- ❌ Server returning non-200 response  
+
+Solution:
+- ✅ Verify webhook endpoint  
+- ✅ Check server logs  
+- ✅ Confirm webhook configuration  
+ 
 ---
 
 ## 📝 Changelog
