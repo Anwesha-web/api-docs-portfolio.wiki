@@ -135,7 +135,8 @@ curl -X GET https://api.mycompany.com/v1/payments/pay_789123 \
 
 ## 3. List Payments
 
-**Endpoint:**  
+**Endpoint:** 
+ 
 `
 GET /payments
 `
