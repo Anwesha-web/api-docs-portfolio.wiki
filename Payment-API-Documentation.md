@@ -30,10 +30,12 @@ Example:
 `Authorization: Bearer YOURAPITOKEN`
 
 Request Header Example:
-`GET /payments HTTP/1.1
-Host: [api.mycompany.com](http://api.mycompany.com/)
+```http
+GET /payments HTTP/1.1
+Host: api.mycompany.com
 Authorization: Bearer YOURAPITOKEN
-Content-Type: application/json`
+Content-Type: application/json
+```
 
 ---
 
