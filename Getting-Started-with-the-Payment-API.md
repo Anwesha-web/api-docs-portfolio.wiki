@@ -56,9 +56,9 @@ https://api.mycompany.com/v1
 
 _**Example endpoint:**_
 
-`text
+```text
 https://api.mycompany.com/v1/payments
-`
+```
 
 ---
 
@@ -81,13 +81,13 @@ Create a payment using the Create Payment endpoint.
 
 _**Endpoint:**_
 
-`http
+```http
 POST /payments
-`
+```
 
 _**Example Request (cURL):**_
 
-`bash
+```bash
 curl -X POST https://api.mycompany.com/v1/payments \
 -H "Authorization: Bearer sktestabc123xyz456" \
 -H "Content-Type: application/json" \
@@ -97,18 +97,19 @@ curl -X POST https://api.mycompany.com/v1/payments \
   "customerid": "cust12345",
   "payment_method": "card"
 }'
-`
+```
 
 _**Request Body:**_
 
-`json
+```json
 {
   "amount": 1500,
   "currency": "USD",
   "customerid": "cust12345",
   "payment_method": "card"
 }
-`
+```
+
 _**Request parameters**_
 
 | Field | Type | Description |
@@ -126,7 +127,7 @@ If the request succeeds, the API returns a JSON response.
 
 _**Example Response:**_
 
-`json
+```json
 {
   "paymentid": "pay987654",
   "status": "success",
@@ -134,7 +135,7 @@ _**Example Response:**_
   "currency": "USD",
   "created_at": "2026-03-17T10:15:00Z"
 }
-`
+```
 
 ---
 
@@ -144,27 +145,27 @@ Check the payment status using the Retrieve Payment endpoint.
 
 _**Endpoint:**_
 
-`http
+```http
 GET /payments/{payment_id}
-`
+```
 
 _**Example Request:**_
 
-`bash
+```bash
 curl -X GET https://api.mycompany.com/v1/payments/pay_987654 \
 -H "Authorization: Bearer sktestabc123xyz456"
-`
+```
 
 _**Example Response:**_
 
-`json
+```json
 {
   "paymentid": "pay987654",
   "status": "success",
   "amount": 1500,
   "currency": "USD"
 }
-`
+```
 
 ---
 
@@ -174,14 +175,14 @@ If the request fails, the API returns an error message.
 
 _**Example Error Response:**_
 
-`json
+```json
 {
   "error": {
     "code": "invalid_request",
     "message": "Currency is not supported"
   }
 }
-`
+```
 
 ---
 
