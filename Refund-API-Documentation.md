@@ -1,4 +1,3 @@
-# Refund API Documentation
 ## 📌 API Overview
 
 The Refund API enables developers to:
