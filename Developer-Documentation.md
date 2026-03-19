@@ -151,11 +151,12 @@ Content-Type: application/json
 
 4.  Go to **Body → raw → JSON**
     
-
+```json
 {  
   "amount": 100,  
   "currency": "USD"  
 }
+```
 
 5.  Click **Send**
     
@@ -168,11 +169,12 @@ Content-Type: application/json
 
 You will see:
 
+```json
 {  
   "id": "pay\_12345",  
   "status": "success"  
 }
-
+```
 * * *
 
 # 📦 SDK Integration (Detailed)
@@ -191,12 +193,13 @@ SDKs allow developers to integrate faster without manually writing HTTP requests
 
 Open your `pom.xml` and add:
 
+```xml
 <dependency>  
   <groupId>com.cloudpay</groupId>  
   <artifactId>cloudpay-sdk</artifactId>  
   <version>1.0.0</version>  
 </dependency>
-
+```
 * * *
 
 ### Step 2: Initialize Client
