@@ -6,6 +6,8 @@
 
 # 🚀 Product Overview
 
+#
+
 CloudPay is a **cloud-native payment processing platform** designed to help businesses integrate and manage **digital payments and refunds** seamlessly.
 
 The platform provides a **scalable, secure, and API-driven infrastructure** that enables developers and enterprises to:
@@ -33,6 +35,8 @@ CloudPay is designed to solve:
 * * *
 
 # ✨ Features
+
+#
 
 ### 💳 Payment Processing
 
