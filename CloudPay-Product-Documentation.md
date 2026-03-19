@@ -62,19 +62,19 @@ Supports webhook-based event delivery for real-time updates.
 
 # 🧩 Use Cases
 
-## 🛒 E-commerce Platforms
+### 🛒 E-commerce Platforms
 
 Enable customers to make payments and receive refunds directly.
 
-## 📦 Subscription Services
+### 📦 Subscription Services
 
 Automate recurring billing and refund scenarios.
 
-## 🏦 Fintech Applications
+### 🏦 Fintech Applications
  
 Integrate secure and compliant payment workflows.
 
-## 📊 Transaction Analytics Systems
+### 📊 Transaction Analytics Systems
  
 Track financial data for reporting and insights.
 
