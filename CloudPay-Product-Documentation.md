@@ -40,37 +40,25 @@ CloudPay is designed to solve:
 
 ## 💳 Payment Processing
 
-# 
-
 Supports secure and fast payment transactions across multiple currencies.
 
 ## 💸 Refund Management
-
-# 
 
 Allows partial and full refunds with tracking capabilities.
 
 ## 🔐 Secure Authentication
 
-# 
-
 Implements token-based authentication (Bearer Token / OAuth-ready).
 
 ## 📊 Real-Time Monitoring
-
-# 
 
 Tracks transaction status, latency, and failures.
 
 ## ⚡ High Scalability
 
-# 
-
 Handles large volumes of requests using distributed architecture.
 
 ## 🔔 Event Notifications
-
-# 
 
 Supports webhook-based event delivery for real-time updates.
 
@@ -80,33 +68,23 @@ Supports webhook-based event delivery for real-time updates.
 
 ## 🛒 E-commerce Platforms
 
-# 
-
 Enable customers to make payments and receive refunds directly.
 
 ## 📦 Subscription Services
 
-# 
-
 Automate recurring billing and refund scenarios.
 
 ## 🏦 Fintech Applications
-
-# 
-
+ 
 Integrate secure and compliant payment workflows.
 
 ## 📊 Transaction Analytics Systems
-
-# 
-
+ 
 Track financial data for reporting and insights.
 
 * * *
 
 # 🏗️ System Architecture
-
-# 
 
 CloudPay follows a **microservices-based architecture** with clear separation of responsibilities.
 
@@ -133,8 +111,6 @@ Microservices Layer
 ## 🔍 Architecture Explanation
 
 ### API Gateway
-
-# 
 
 Acts as the entry point for all client requests and handles:
 
