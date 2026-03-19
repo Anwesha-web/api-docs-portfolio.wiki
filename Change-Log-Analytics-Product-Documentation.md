@@ -1,5 +1,3 @@
-# Product Documentation Example (SaaS Platform)
-
 ## 📘 Product: CloudLog Analytics Platform
 
 ### 📌 Product Overview
