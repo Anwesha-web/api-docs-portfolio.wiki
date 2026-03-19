@@ -288,7 +288,7 @@ Why important?
 *   S3 bucket / CDN
     
 
-## Example (GitHub Pages)
+ **Example (GitHub Pages)**
 
 # 
 ```yaml
