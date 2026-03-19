@@ -34,27 +34,27 @@ CloudPay is designed to solve:
 
 # ✨ Features
 
-## 💳 Payment Processing
+### 💳 Payment Processing
 
 Supports secure and fast payment transactions across multiple currencies.
 
-## 💸 Refund Management
+### 💸 Refund Management
 
 Allows partial and full refunds with tracking capabilities.
 
-## 🔐 Secure Authentication
+### 🔐 Secure Authentication
 
 Implements token-based authentication (Bearer Token / OAuth-ready).
 
-## 📊 Real-Time Monitoring
+### 📊 Real-Time Monitoring
 
 Tracks transaction status, latency, and failures.
 
-## ⚡ High Scalability
+### ⚡ High Scalability
 
 Handles large volumes of requests using distributed architecture.
 
-## 🔔 Event Notifications
+### 🔔 Event Notifications
 
 Supports webhook-based event delivery for real-time updates.
 
