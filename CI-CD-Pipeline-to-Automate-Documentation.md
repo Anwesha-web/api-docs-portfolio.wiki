@@ -60,7 +60,7 @@ Publish Documentation
 
 # 
 
- * **Developer updates:**
+  **Developer updates:**
 
  *   README.md
      
