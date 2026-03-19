@@ -62,56 +62,56 @@ Developer → GitHub → Jenkins Pipeline → Docker Build → Docker Hub
 
 ## 📄 Jenkinsfile
 
-pipeline {  
-    agent any  
+`pipeline {  `
+    `agent any  `
   
-    environment {  
-        DOCKER\_IMAGE = "cloudpay/payment-service"  
-        DOCKER\_TAG = "latest"  
-    }  
+    `environment {  `
+        `DOCKER\_IMAGE = "cloudpay/payment-service"  `
+        `DOCKER\_TAG = "latest"  `
+    `}  `
   
-    stages {  
+    `stages {  `
   
-        stage('Checkout Code') {  
-            steps {  
-                git 'https://github.com/your-repo/cloudpay.git'  
-            }  
-        }  
+        `stage('Checkout Code') {  `
+            `steps {  `
+                `git 'https://github.com/your-repo/cloudpay.git'  `
+            `}  `
+        `}  `
   
-        stage('Build Application') {  
-            steps {  
-                sh 'mvn clean package'  
-            }  
-        }  
+        `stage('Build Application') {  `
+            `steps {  `
+                `sh 'mvn clean package'  `
+            `}  `
+        `}  `
   
-        stage('Run Tests') {  
-            steps {  
-                sh 'mvn test'  
-            }  
-        }  
+        `stage('Run Tests') {  `
+            `steps {  `
+                `sh 'mvn test'  `
+            `}  `
+        `}  `
   
-        stage('Build Docker Image') {  
-            steps {  
-                sh 'docker build -t $DOCKER\_IMAGE:$DOCKER\_TAG .'  
-            }  
-        }  
+        `stage('Build Docker Image') {  `
+            `steps {  `
+                `sh 'docker build -t $DOCKER\_IMAGE:$DOCKER\_TAG .'  `
+            `}  `
+        `}  `
   
-        stage('Push to Docker Hub') {  
-            steps {  
-                withCredentials(\[string(credentialsId: 'docker-pass', variable: 'DOCKER\_PASS')\]) {  
-                    sh 'docker login -u your-username -p $DOCKER\_PASS'  
-                    sh 'docker push $DOCKER\_IMAGE:$DOCKER\_TAG'  
-                }  
-            }  
-        }  
+        `stage('Push to Docker Hub') {  `
+            `steps {  `
+                `withCredentials(\[string(credentialsId: 'docker-pass', variable: 'DOCKER\_PASS')\]) {  `
+                    `sh 'docker login -u your-username -p $DOCKER\_PASS'  `
+                    `sh 'docker push $DOCKER\_IMAGE:$DOCKER\_TAG'  `
+                `}  `
+            `}  `
+        `}  `
   
-        stage('Deploy to Kubernetes') {  
-            steps {  
-                sh 'kubectl apply -f k8s/deployment.yaml'  
-            }  
-        }  
-    }  
-}
+        `stage('Deploy to Kubernetes') {  `
+            `steps {  `
+                `sh 'kubectl apply -f k8s/deployment.yaml'  `
+            `}  `
+        `}  `
+    `}  `
+`}`
 
 * * *
 
