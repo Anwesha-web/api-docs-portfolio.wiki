@@ -397,7 +397,7 @@ Always verify:
 # 
 ```json
 {  
-  "error": "rate\_limit\_exceeded"  
+  "error": "rate_limit_exceeded"  
 }
 ```
 * * *
