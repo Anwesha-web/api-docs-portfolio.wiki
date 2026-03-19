@@ -171,7 +171,7 @@ You will see:
 
 ```json
 {  
-  "id": "pay\_12345",  
+  "id": "pay_12345",  
   "status": "success"  
 }
 ```
@@ -205,31 +205,31 @@ Open your `pom.xml` and add:
 ### Step 2: Initialize Client
 
 # 
-
-CloudPayClient client \= new CloudPayClient("YOUR\_API\_KEY");
-
+```java
+CloudPayClient client = new CloudPayClient("YOUR\_API\_KEY");
+```
 * * *
 
 ### Step 3: Create Payment
 
 # 
-
-PaymentRequest request \= new PaymentRequest();  
+```java
+PaymentRequest request = new PaymentRequest();  
 request.setAmount(100);  
 request.setCurrency("USD");  
   
-PaymentResponse response \= client.createPayment(request);
-
+PaymentResponse response = client.createPayment(request);
+```
 * * *
 
 ### Step 4: Handle Response
 
 # 
-
+```java
 if(response.getStatus().equals("success")) {  
     System.out.println("Payment successful");  
 }
-
+```
 * * *
 
 * * *
@@ -247,29 +247,29 @@ pip install cloudpay-sdk
 ### Step 2: Initialize Client
 
 # 
-
-from cloudpay import Client  
-client \= Client(api\_key\="YOUR\_API\_KEY")
-
+```python
+from cloudpay import Client
+client = Client(api_key="YOUR_API_KEY")
+```
 * * *
 
 ### Step 3: Create Payment
 
 # 
-
-response \= client.create\_payment({  
-    "amount": 100,  
-    "currency": "USD"  
+```python
+response = client.create_payment({
+    "amount": 100,
+    "currency": "USD"
 })
-
+```
 * * *
 
 ### Step 4: Print Response
 
 # 
-
+```python
 print(response)
-
+```
 * * *
 
 # 🔄 API Versioning (Detailed)
@@ -294,9 +294,9 @@ Without versioning:
 ## 📥 Example
 
 # 
-
+```http
 https://api.cloudpay.com/v1/payments
-
+```
 * * *
 
 ## 🔁 Upgrade Strategy
@@ -329,12 +329,12 @@ Webhooks allow CloudPay to **send real-time updates to your system**.
 # 
 
 Example (Node.js):
-
-app.post('/webhook', (req, res) => {  
-  console.log(req.body);  
-  res.sendStatus(200);  
+```javaScript
+app.post('/webhook', (req, res) => {
+  console.log(req.body);
+  res.sendStatus(200);
 });
-
+```
 * * *
 
 ## ⚙️ Step 2: Register Webhook in Dashboard
@@ -347,9 +347,9 @@ app.post('/webhook', (req, res) => {
     
 3.  Add URL:
     
-
+```http
 https://yourapp.com/webhook
-
+```
 * * *
 
 ## 📥 Step 3: Receive Event
@@ -357,14 +357,14 @@ https://yourapp.com/webhook
 # 
 
 Example:
-
+```json
 {  
   "event": "payment.success",  
   "data": {  
-    "id": "pay\_123"  
+    "id": "pay_123"  
   }  
 }
-
+```
 * * *
 
 ## ⚠️ Step 4: Validate Event
@@ -395,11 +395,11 @@ Always verify:
 ## ❌ Error Example
 
 # 
-
+```json
 {  
   "error": "rate\_limit\_exceeded"  
 }
-
+```
 * * *
 
 ## ✅ Best Practice
@@ -424,7 +424,7 @@ Retry after: 2 seconds → 4 → 8 (exponential backoff)
 
 Error:
 
-401 Unauthorized
+`401 Unauthorized`
 
 Fix:  
 • Check API key  
