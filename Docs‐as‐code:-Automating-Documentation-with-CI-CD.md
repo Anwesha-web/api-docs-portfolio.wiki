@@ -170,7 +170,7 @@ Example:
 
 # 
 
-    `cspell "docs/**/*.md"`
+    cspell "docs/**/*.md"
     
 
 * * *
@@ -186,7 +186,7 @@ Checks:
 
 Example:
 
-    `mvn compile`
+    mvn compile
     
 
 * * *
