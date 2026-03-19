@@ -109,7 +109,7 @@ Checks:
 *   Style consistency
     
 
-    markdownlint docs/
+   `markdownlint docs/`
     
 
 * * *
@@ -125,7 +125,7 @@ Checks:
 *   Invalid external URLs
     
 
-    markdown-link-check docs/api.md
+    `markdown-link-check docs/api.md`
     
 
 * * *
@@ -143,7 +143,7 @@ Checks:
 *   Invalid request/response definitions
     
 
-    swagger-cli validate openapi.yaml
+    `swagger-cli validate openapi.yaml`
     
 
 * * *
@@ -161,7 +161,7 @@ Ensures API examples actually work:
 
 Example:
 
-    newman run postman_collection.json
+    `newman run postman_collection.json`
     
 
 * * *
@@ -170,7 +170,7 @@ Example:
 
 # 
 
-    cspell "docs/**/*.md"
+    `cspell "docs/**/*.md"`
     
 
 * * *
@@ -186,7 +186,7 @@ Checks:
 
 Example:
 
-    mvn compile
+    `mvn compile`
     
 
 * * *
@@ -310,7 +310,7 @@ Example:
 # 📊 Complete CI/CD Workflow Example
 
 # 
-    ```yaml
+```yaml
     name: Docs Pipeline
     
     on:
@@ -344,13 +344,14 @@ Example:
     
           - name: Deploy Docs
             run: mkdocs gh-deploy
-          ```
+```
 
 * * *
 
 # 🧠 What Exactly Gets Validated? (Deep Breakdown)
 
-# | Category | What is Checked | Why it Matters |
+# 
+| Category | What is Checked | Why it Matters |
 | --- | --- | --- |
 | Markdown | Formatting, headings | Professional readability |
 | Links | Broken URLs | Prevents dead references |
