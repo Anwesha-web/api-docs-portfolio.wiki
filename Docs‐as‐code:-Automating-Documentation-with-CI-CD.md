@@ -161,7 +161,7 @@ Ensures API examples actually work:
 
 Example:
 
-    `newman run postman_collection.json`
+    newman run postman_collection.json
     
 
 * * *
