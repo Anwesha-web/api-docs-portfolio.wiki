@@ -38,7 +38,28 @@ CI/CD solves this by ensuring:
 
 # 
 
-    Developer → Push Code → CI Pipeline → Validate Docs → Generate Docs → Deploy App → Publish Docs
+    Developer Pushes Code
+        │
+        ▼
+CI Pipeline Triggered
+        │
+        ▼
+Validate Documentation
+(Check Markdown formatting, broken links)
+        │
+        ▼
+Generate API Documentation
+(OpenAPI / Swagger generation)
+        │
+        ▼
+Build Documentation Site
+(MkDocs / Docusaurus / Sphinx)
+        │
+        ▼
+Publish Documentation
+(GitHub Pages / Internal Portal)
+
+
 #
 
 Developer Pushes Code
