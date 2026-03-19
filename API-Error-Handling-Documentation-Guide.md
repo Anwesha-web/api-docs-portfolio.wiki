@@ -249,27 +249,6 @@ Avoid these issues:
 
 * * *
 
-## Example Error Handling Flow
-
-# 
-
-Client Request  
-      │  
-      ▼  
-API Validation  
-      │  
- ┌────┴────┐  
- │         │  
-Valid     Invalid  
- │         │  
- ▼         ▼  
-Success   Return Error Response  
-              │  
-              ▼  
-      Developer Fixes Issue
-
-* * *
-
 ## Tools for Error Documentation
 
 # 
