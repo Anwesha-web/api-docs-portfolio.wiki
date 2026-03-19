@@ -166,12 +166,14 @@ Help developers fix errors quickly.
 
 Explain how rate limits work.
 
+```json
 {  
   "error": {  
     "code": "RATE_LIMIT_EXCEEDED",  
     "message": "Too many requests. Please try again later."  
   }  
 }
+```
 
 Include headers if applicable:
 
