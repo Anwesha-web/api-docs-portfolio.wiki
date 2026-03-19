@@ -62,6 +62,7 @@ Developer → GitHub → Jenkins Pipeline → Docker Build → Docker Hub
 
 ## 📄 Jenkinsfile
 
+```groovy
 pipeline {  
     agent any  
   
@@ -112,7 +113,7 @@ pipeline {
         }  
     }  
 }
-
+```
 * * *
 
 # 🐳 Docker Configuration
