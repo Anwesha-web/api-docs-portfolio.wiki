@@ -1,4 +1,4 @@
-## 📘 Documentation
+## 📘 Platform Documentation
 
 ### 💳 CloudPay Platform
 - [Product Documentation](CloudPay-Product-Documentation)
