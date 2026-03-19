@@ -39,7 +39,7 @@ CI/CD solves this by ensuring:
 # 
 
     Developer Pushes Code
-        │        ▼
+        │
 CI Pipeline Triggered
         │
 Validate Documentation
