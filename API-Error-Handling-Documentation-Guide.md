@@ -53,6 +53,7 @@ A complete API error documentation should include:
 
 Define a **standard error response format**.
 
+```json
 {  
   "error": {  
     "code": "INVALID_REQUEST",  
@@ -61,7 +62,7 @@ Define a **standard error response format**.
     "request_id": "abc123xyz"  
   }  
 }
-
+```
  **Field Explanation**
 
 # 
@@ -131,14 +132,16 @@ Content-Type: application/json
 
 **Response**
 
+```json
 {  
   "error": {  
-    "code": "INVALID\_REQUEST",  
+    "code": "INVALID_REQUEST",  
     "message": "The 'email' field is required.",  
     "details": "Include 'email' in the request body.",  
-    "request\_id": "req\_12345"  
+    "request_id": "req_12345"  
   }  
 }
+```
 
 * * *
 
@@ -184,12 +187,14 @@ X-RateLimit-Reset: 1672531200
 
 Clearly document auth-related failures.
 
+```json
 {  
   "error": {  
-    "code": "AUTH\_FAILED",  
+    "code": "AUTH_FAILED",  
     "message": "Invalid API key."  
   }  
 }
+```
 
 **Common causes:**
 
