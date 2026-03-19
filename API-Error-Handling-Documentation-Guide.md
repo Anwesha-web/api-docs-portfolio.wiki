@@ -114,7 +114,7 @@ Use consistent, descriptive error codes.
 
 Provide real request + response examples.
 
-#### Example: Missing Required Field
+ **Example: Missing Required Field**
 
 # 
 
