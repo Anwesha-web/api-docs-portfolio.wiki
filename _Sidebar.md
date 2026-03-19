@@ -1,4 +1,4 @@
-## 📘 Platform Documentation
+## 📘 Documentation
 
 ### 💳 CloudPay Platform
 - [Product Documentation](CloudPay-Product-Documentation)
@@ -7,3 +7,18 @@
 
 ### 📊 Change Log Analytics
 - [Product Documentation](Change-Log-Analytics-Product-Documentation)
+
+### API Documentation
+- [Payment API Documentation](Payment-API-Documentation)
+- [Getting started with Payment API](Getting-Started-with-the-Payment-API)
+- [Refund API Documentation](Refund-API-Documentation)
+- [Stripe API Documentation](Stripe-API-Documentation)
+- [API Error Handling Documentation Guide](API-Error-Handling-Documentation-Guide)
+
+### Developer Documentation
+- [Developer Documentation](Developer-Documentation)
+
+### Devops Documentation
+- [CI CD Pipeline to Automate Documentation](CI-CD-Pipeline-to-Automate-Documentation)
+- [DevOps & CI/CD Pipeline Documentation](CloudPay-DevOps)
+
