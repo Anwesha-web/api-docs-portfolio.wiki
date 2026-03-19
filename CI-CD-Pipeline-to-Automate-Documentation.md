@@ -35,10 +35,9 @@ CI/CD solves this by ensuring:
 * * *
 
 # 🔁 End-to-End Flow
-
-# 
-
-    Developer Pushes Code
+ 
+```
+Developer Pushes Code
         │
 CI Pipeline Triggered
         │
@@ -53,7 +52,7 @@ Build Documentation Site
         │
 Publish Documentation
 (GitHub Pages / Internal Portal)
-
+```
 
 #
 
