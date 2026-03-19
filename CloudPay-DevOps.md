@@ -120,6 +120,7 @@ pipeline {
 
 ## 📄 Dockerfile
 
+```dockerfile
 FROM openjdk:17-jdk-slim  
   
 WORKDIR /app  
@@ -127,13 +128,14 @@ WORKDIR /app
 COPY target/payment-service.jar app.jar  
   
 ENTRYPOINT \["java", "-jar", "app.jar"\]
+```
 
 * * *
 
 # ☸️ Kubernetes Deployment
 
 ## 📄 deployment.yaml
-
+```yaml
 apiVersion: apps/v1  
 kind: Deployment  
 metadata:  
@@ -153,11 +155,13 @@ spec:
         image: cloudpay/payment-service:latest  
         ports:  
         - containerPort: 8080
+```
 
 * * *
 
 ## 📄 service.yaml
 
+```yaml
 apiVersion: v1  
 kind: Service  
 metadata:  
@@ -170,6 +174,7 @@ spec:
     - port: 80  
       targetPort: 8080  
       nodePort: 30007
+```yaml
 
 * * *
 
@@ -205,14 +210,15 @@ Logs are collected and visualized using:
 
 ## 📄 Filebeat Configuration
 
+```yaml
 filebeat.inputs:  
-\- type: log  
+ - type: log  
   paths:  
     - /var/log/app.log  
   
 output.logstash:  
-  hosts: \["logstash:5044"\]
-
+  hosts: ["logstash:5044"]
+```
 * * *
 
 # 🔐 Security Best Practices
@@ -237,9 +243,10 @@ output.logstash:
 ## ❌ Deployment Failed
 
 Check:
-
+```
 kubectl get pods  
 kubectl describe pod <pod-name>
+```
 
 * * *
 
@@ -255,7 +262,7 @@ Cause:
 
 Check:
 
-kubectl get svc
+`kubectl get svc`
 
 * * *
 
