@@ -174,7 +174,7 @@ spec:
     - port: 80  
       targetPort: 8080  
       nodePort: 30007
-```yaml
+```
 
 * * *
 
