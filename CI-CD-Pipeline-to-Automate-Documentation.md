@@ -58,18 +58,18 @@ Publish Documentation
 
  **🧩 Step 1: Developer Writes Documentation**
 
- **What happens here?**
+       **What happens here?**
 
 # 
 
-**Developer updates:**
+ **Developer updates:**
 
-*   README.md
-    
-*   API specs (OpenAPI / Swagger YAML)
-    
-*   Markdown docs (Wiki / docs folder)
-    
+ *   README.md
+     
+ *   API specs (OpenAPI / Swagger YAML)
+     
+ *   Markdown docs (Wiki / docs folder)
+
 
  **Example Structure**
 
@@ -89,7 +89,7 @@ Publish Documentation
 
  **⚙️ Step 2: Code Push Triggers CI Pipeline**
 
-## Trigger Example (GitHub Actions)
+       **Trigger Example (GitHub Actions)**
 
 # 
 ```yaml
