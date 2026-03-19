@@ -62,18 +62,18 @@ Application → Log Shipper (Filebeat / Fluentd)
 Install **Filebeat** on your server.
 
 Example configuration:
-
+```yaml
 filebeat.inputs:  
-\- type: log  
-  paths:  
-    - /var/log/\*.log  
+ - type: log  
+   paths:  
+    - /var/log/*.log  
   
 output.logstash:  
-  hosts: \["logstash.company.com:5044"\]
-
+  hosts: ["logstash.company.com:5044"]
+```
 Restart Filebeat.
 
-sudo systemctl restart filebeat
+`sudo systemctl restart filebeat`
 
 Logs will start appearing in the CloudLog dashboard.
 
@@ -153,7 +153,7 @@ Create an alert for critical errors.
 
 Example:
 
-error\_count > 50 within 5 minutes
+error_count > 50 within 5 minutes
 
 Alert channels supported:
 
@@ -187,7 +187,7 @@ sudo systemctl status filebeat
 
 Check Elasticsearch health.
 
-GET /\_cluster/health
+GET /_cluster/health
 
 Status should be:
 
