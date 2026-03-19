@@ -4,6 +4,7 @@
 - [Overview](CloudPay-Overview)
 - [Architecture](CloudPay-Architecture)
 - [API Docs](CloudPay-API)
+- [DevOps](CloudPay-DevOps)
 - [CI/CD](CloudPay-CICD)
 
 ### 📊 Change Log Analytics
