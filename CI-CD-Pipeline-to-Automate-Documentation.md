@@ -58,11 +58,9 @@ Publish Documentation
 
  **🧩 Step 1: Developer Writes Documentation**
 
-       * What happens here?
-
 # 
 
- **Developer updates:**
+ * **Developer updates:**
 
  *   README.md
      
