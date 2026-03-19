@@ -58,7 +58,7 @@ Publish Documentation
 
  **🧩 Step 1: Developer Writes Documentation**
 
-       **What happens here?**
+       * What happens here?
 
 # 
 
