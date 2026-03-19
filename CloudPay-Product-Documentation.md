@@ -66,6 +66,8 @@ Supports webhook-based event delivery for real-time updates.
 
 # 🧩 Use Cases
 
+#
+
 ### 🛒 E-commerce Platforms
 
 Enable customers to make payments and receive refunds directly.
