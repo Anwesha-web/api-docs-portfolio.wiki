@@ -42,7 +42,7 @@ Application → Log Shipper (Filebeat / Fluentd)
 
 # 🚀 Getting Started
 
-## Step 1: Create an Account
+ **Step 1: Create an Account**
 
 ## 
 
@@ -55,13 +55,13 @@ Application → Log Shipper (Filebeat / Fluentd)
 
 * * *
 
-## Step 2: Connect Your Application
+ **Step 2: Connect Your Application**
 
 ## 
 
 Install **Filebeat** on your server.
 
-Example configuration:
+**Example configuration:**
 ```yaml
 filebeat.inputs:  
  - type: log  
