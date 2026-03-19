@@ -56,13 +56,13 @@ Publish Documentation
 
 * * *
 
-# 🧩 Step 1: Developer Writes Documentation
+ **🧩 Step 1: Developer Writes Documentation**
 
-## What happens here?
+ **What happens here?**
 
 # 
 
-Developer updates:
+**Developer updates:**
 
 *   README.md
     
@@ -71,7 +71,7 @@ Developer updates:
 *   Markdown docs (Wiki / docs folder)
     
 
-## Example Structure
+ **Example Structure**
 
 # 
 
@@ -87,7 +87,7 @@ Developer updates:
 
 * * *
 
-# ⚙️ Step 2: Code Push Triggers CI Pipeline
+ **⚙️ Step 2: Code Push Triggers CI Pipeline**
 
 ## Trigger Example (GitHub Actions)
 
@@ -103,13 +103,13 @@ Developer updates:
 
 * * *
 
-# 🔍 Step 3: Documentation Validation (VERY IMPORTANT)
+ **🔍 Step 3: Documentation Validation (VERY IMPORTANT)**
 
 # 
 
 This is where most real-world pipelines add value.
 
-## ✅ 3.1 Markdown Linting
+ **✅ 3.1 Markdown Linting**
 
 # 
 
@@ -127,7 +127,7 @@ Checks:
 
 * * *
 
-## ✅ 3.2 Link Validation
+ **✅ 3.2 Link Validation**
 
 # 
 
@@ -143,7 +143,7 @@ Checks:
 
 * * *
 
-## ✅ 3.3 OpenAPI / Swagger Validation
+ **✅ 3.3 OpenAPI / Swagger Validation**
 
 # 
 
@@ -161,7 +161,7 @@ Checks:
 
 * * *
 
-## ✅ 3.4 Example Request Validation
+ **✅ 3.4 Example Request Validation**
 
 # 
 
@@ -179,7 +179,7 @@ Example:
 
 * * *
 
-## ✅ 3.5 Spell Check & Grammar (Optional but Professional)
+ **✅ 3.5 Spell Check & Grammar (Optional but Professional)**
 
 # 
 
@@ -188,7 +188,7 @@ Example:
 
 * * *
 
-## ✅ 3.6 Code Snippet Validation
+ **✅ 3.6 Code Snippet Validation**
 
 # 
 
@@ -204,7 +204,7 @@ Example:
 
 * * *
 
-# ⚠️ If ANY validation fails:
+ **⚠️ If ANY validation fails**:
 
 # 
 
@@ -213,13 +213,13 @@ Pipeline ❌ FAILS
 
 * * *
 
-# 🏗️ Step 4: Documentation Generation
+ **🏗️ Step 4: Documentation Generation**
 
 # 
 
 After validation passes:
 
-## 📄 4.1 Generate API Docs
+ **📄 4.1 Generate API Docs**
 
 # 
 
@@ -235,7 +235,7 @@ Tools:
 
 * * *
 
-## 📄 4.2 Generate Static Documentation Site
+ **📄 4.2 Generate Static Documentation Site**
 
 # 
 
@@ -251,7 +251,7 @@ Tools:
 
 * * *
 
-## 📄 4.3 Convert Markdown → HTML
+ **📄 4.3 Convert Markdown → HTML**
 
 # 
 
@@ -275,9 +275,9 @@ Why important?
 
 * * *
 
-# 🌍 Step 6: Documentation Publishing
+ **🌍 Step 6: Documentation Publishing**
 
-## Where docs are published?
+ **Where docs are published?**
 
 # 
 
@@ -301,7 +301,7 @@ Why important?
 
 * * *
 
-# 🔄 Step 7: Versioning Documentation
+ **🔄 Step 7: Versioning Documentation**
 
 # 
 
