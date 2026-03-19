@@ -2,8 +2,6 @@
 
 ## 📌 Category: Product Documentation
 
-# 
-
 * * *
 
 # 🚀 Product Overview
