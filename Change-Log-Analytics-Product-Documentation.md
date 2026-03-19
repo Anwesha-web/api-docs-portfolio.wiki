@@ -112,13 +112,13 @@ Available dashboards:
 
 # ⚙️ Key Features
 
-### Real-Time Log Monitoring
+ **Real-Time Log Monitoring**
 
 ## 
 
 View logs instantly as they are generated.
 
-### Smart Alerting
+ **Smart Alerting**
 
 ## 
 
@@ -128,7 +128,7 @@ Create alerts based on:
 • High latency  
 • Log anomalies
 
-### Search and Filtering
+ **Search and Filtering**
 
 ## 
 
@@ -165,7 +165,7 @@ Alert channels supported:
 
 # ❗ Troubleshooting
 
-### Logs Not Appearing
+ **Logs Not Appearing**
 
 ## 
 
@@ -181,33 +181,33 @@ sudo systemctl status filebeat
 
 * * *
 
-### Dashboard Not Loading
+ **Dashboard Not Loading**
 
 ## 
 
 Check Elasticsearch health.
 
-GET /_cluster/health
+`GET /_cluster/health`
 
 Status should be:
 
-green
+`green`
 
 * * *
 
 # 📄 Release Notes
 
-### Version 2.1
+ **Version 2.1**
 
 ## 
 
-New features:
+**New features:**
 
 • Real-time anomaly detection  
 • Faster log indexing  
 • Improved dashboard performance
 
-Bug fixes:
+**Bug fixes:**
 
 • Fixed log parsing issue for JSON logs
 
