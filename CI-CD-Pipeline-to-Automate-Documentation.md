@@ -54,30 +54,6 @@ Publish Documentation
 (GitHub Pages / Internal Portal)
 ```
 
-#
-
-Developer Pushes Code
-        │
-        ▼
-CI Pipeline Triggered
-        │
-        ▼
-Validate Documentation
-(Check Markdown formatting, broken links)
-        │
-        ▼
-Generate API Documentation
-(OpenAPI / Swagger generation)
-        │
-        ▼
-Build Documentation Site
-(MkDocs / Docusaurus / Sphinx)
-        │
-        ▼
-Publish Documentation
-(GitHub Pages / Internal Portal)
-    
-
 * * *
 
 # 🧩 Step 1: Developer Writes Documentation
