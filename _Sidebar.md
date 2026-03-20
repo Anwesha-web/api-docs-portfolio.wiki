@@ -4,6 +4,7 @@
 - [Product Documentation](CloudPay-Product-Documentation)
 - [Developer Documentation](Developer-Documentation)
 - [DevOps & CI/CD Pipeline Documentation](CloudPay-DevOps)
+- [CloudPay Integration Guides (DevOps + Cloud)](CloudPay-Integration-Guides-(DevOps-+-Cloud))
 
 ### 📊 Change Log Analytics
 - [Product Documentation](Change-Log-Analytics-Product-Documentation)
