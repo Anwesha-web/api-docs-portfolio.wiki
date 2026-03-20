@@ -17,7 +17,7 @@
 
 ### Developer Documentation
 - [Developer Documentation](Developer-Documentation)
-- [SDK Documentation](SDK-Documentation)
+- [PayFlow SDK Documentation](PayFlow-SDK-Documentation)
 - [Create User SDK Documentation](Create-User-SDK-Documentation)
 
 ### Devops Documentation
