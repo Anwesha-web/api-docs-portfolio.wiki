@@ -18,6 +18,7 @@
 ### Developer Documentation
 - [Developer Documentation](Developer-Documentation)
 - [SDK Documentation](SDK-Documentation)
+- [Create User SDK Documentation](Create-User-SDK-Documentation)
 
 ### Devops Documentation
 - [CI CD Pipeline to Automate Documentation](CI-CD-Pipeline-to-Automate-Documentation)
