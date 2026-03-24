@@ -111,3 +111,69 @@ Mac:
 ## Step 7: Run Script
 
     ./generate-docs.sh
+
+
+## Step 8: Update Your Script
+
+Only change THIS part in your script:
+
+    \"input\": \"Act as a senior technical writer.
+
+    Generate professional API documentation using this structure:
+
+    1. Endpoint & Method
+    2. Description
+    3. Authentication
+    4. Request Parameters
+    5. Request Example (curl + Python)
+    6. Response Example
+    7. Error Responses
+    8. Notes / Edge Cases
+
+    Ensure clear and production-ready Markdown.
+
+    OpenAPI Spec:
+    $SPEC\"
+
+---
+
+## Step 9: What You’ll See Now
+
+Your docs.md will improve like:
+
+### ✅ Before:
+- Basic description  
+- Simple response  
+
+### ✅ After:
+- Structured sections  
+- Better examples  
+- Real-world clarity  
+- Interview-level quality  
+
+---
+
+## Step 9: Add Custom Context (Next Level)
+
+You can guide AI further:
+
+Example:
+
+    This API belongs to a fintech payment system.
+    Focus on security and validation.
+
+👉 Output becomes domain-specific
+
+---
+
+## Step 10: Real Industry Trick
+
+Companies don’t just say “generate docs”
+
+They use:
+
+    Strict templates + AI
+
+Example mindset:
+
+    Follow this exact format. Do not skip any section.
