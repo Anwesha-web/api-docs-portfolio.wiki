@@ -332,3 +332,153 @@ Tell AI to:
 - OpenAPI files often have 100+ endpoints  
 - Documentation is generated automatically  
 - Technical writers refine, not write from scratch
+
+
+# 🚀 Split Docs per API (Production-Level)
+
+## 🎯 Goal
+
+    openapi.yaml → split → AI → multiple .md files
+
+---
+
+## 🧠 Key Idea
+
+Instead of generating one big documentation file:
+
+- Extract one endpoint at a time  
+- Generate documentation per endpoint  
+- Save each as a separate `.md` file  
+
+---
+
+## 🧱 STEP 1: Create Output Folder
+
+    mkdir docs
+
+---
+
+## 🧱 STEP 2: Install yq
+
+### Ubuntu:
+
+    sudo apt install yq
+
+### Mac:
+
+    brew install yq
+
+---
+
+## 🧠 What is yq?
+
+- YAML processor (like jq for JSON)  
+- Helps extract specific API endpoints  
+
+---
+
+## 🧱 STEP 3: Create Script File
+
+    touch split-docs.sh
+
+Open it:
+
+    nano split-docs.sh
+
+---
+
+## 🧱 STEP 4: Add Script
+
+    #!/bin/bash
+
+    mkdir -p docs
+
+    # Loop through each endpoint
+    for path in $(yq e '.paths | keys | .[]' openapi.yaml); do
+
+      for method in $(yq e ".paths[\"$path\"] | keys | .[]" openapi.yaml); do
+
+        # Extract specific endpoint
+        SPEC=$(yq e ".paths[\"$path\"][\"$method\"]" openapi.yaml | sed 's/"/\\"/g')
+
+        FILE_NAME=$(echo "$path-$method" | sed 's/\//_/g')
+
+        curl https://api.openai.com/v1/responses \
+          -H "Authorization: Bearer $OPENAI_API_KEY" \
+          -H "Content-Type: application/json" \
+          -d "{
+            \"model\": \"gpt-4.1-mini\",
+            \"input\": \"Generate API documentation for endpoint $method $path with examples:\n$SPEC\"
+          }" \
+        | jq -r '.output[0].content[0].text' > docs/$FILE_NAME.md
+
+      done
+
+    done
+
+    echo "Split documentation generated in docs/ folder"
+
+---
+
+## 🧱 STEP 5: Make Script Executable
+
+    chmod +x split-docs.sh
+
+---
+
+## 🧱 STEP 6: Run Script
+
+    ./split-docs.sh
+
+---
+
+## 📂 Output Structure
+
+    docs/
+      _users-post.md
+      _users-get.md
+      _users_{id}-get.md
+
+---
+
+## 🔥 What You Built
+
+    Monolithic API → Modular Documentation System
+
+---
+
+## 🧠 Optional Improvements
+
+Better file names:
+
+    users-create.md  
+    users-list.md  
+    users-get-by-id.md  
+
+---
+
+## 🚀 Why This Matters
+
+- Automation mindset  
+- YAML parsing (yq)  
+- AI integration  
+- Scalable documentation system  
+
+---
+
+## 🎯 Tasks
+
+1. Install yq  
+2. Create script  
+3. Run script  
+4. Check docs/ folder  
+
+---
+
+## 🚀 Next Step
+
+Convert this into:
+
+- GitHub project  
+- Portfolio-ready README  
+- Resume bullet points
