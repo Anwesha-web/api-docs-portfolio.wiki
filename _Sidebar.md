@@ -25,6 +25,7 @@
 ### GenAI Documentation 
 - [GenAI Text API – Developer Documentation](GenAI-Text-API---Developer-Documentation)
 - [SARA – Smart AI Response Assistant](SARA-–-Smart-AI-Response-Assistant)
+- [Vertex AI Text Generation API – Developer Guide](Vertex-AI-Text-Generation-API-–-Developer Guide)
 
 
 
