@@ -1,10 +1,11 @@
+# SARA – Smart AI Response Assistant
 **Product Documentation (GenAI Feature Overview)**
 
 ---
 
 ## 🔹 Feature Overview
 
-**SARA (Smart AI Response Assistant)** is a GenAI-powered assistant designed to provide intelligent, context-aware responses for banking and enterprise use cases.
+**SARA (Smart AI Response Assistant)** is a GenAI-powered virtual assistant designed to provide intelligent, context-aware responses for banking and enterprise use cases.
 
 ### What SARA Does
 - Answers user queries using natural language  
@@ -84,6 +85,31 @@ SARA uses LLMs, so responses are **non-deterministic** and may vary slightly.
 - Ambiguous intent  
 
 > ⚠️ Users should validate critical financial or operational information before taking action.
+
+---
+
+## 🔹 Hallucination Disclaimer
+
+SARA is powered by Large Language Models (LLMs), which can sometimes generate responses that are **plausible but incorrect or not grounded in actual data**.
+
+### What This Means
+- Responses may occasionally include inaccurate or fabricated details  
+- The model may confidently present incorrect information  
+- Outputs are generated based on patterns, not real-time understanding  
+
+### When Hallucinations Are More Likely
+- Vague or incomplete prompts  
+- Lack of sufficient context from retrieval systems  
+- Highly specific or uncommon queries  
+- Requests beyond supported domain knowledge  
+
+### Mitigation Guidelines
+- Always verify critical information (especially financial data)  
+- Use clear and context-rich prompts  
+- Cross-check responses with trusted systems or sources  
+- Prefer structured queries for higher accuracy  
+
+> ⚠️ SARA should not be solely relied upon for high-risk decisions without human validation.
 
 ---
 
