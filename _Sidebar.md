@@ -21,11 +21,9 @@
 - [PayFlow SDK Documentation](PayFlow-SDK-Documentation)
 - [Create User SDK Documentation](Create-User-SDK-Documentation)
 
-### Product Documentation 
-- [Product Documentation](Change-Log-Analytics-Product-Documentation)
-- [Product Documentation](CloudPay-Product-Documentation)
 
 ### GenAI Documentation 
+- [GenAI Text API – Developer Documentation](GenAI-Text-API---Developer-Documentation)
 
 
 
