@@ -177,3 +177,158 @@ They use:
 Example mindset:
 
     Follow this exact format. Do not skip any section.
+
+
+# 🚀 Goal: Multi API Automation
+
+    Multiple APIs → AI → structured docs (auto-generated)
+
+---
+
+## 🧠 Two Real Approaches
+
+### ✅ Approach 1 (Simple & Practical – START HERE)
+
+- One openapi.yaml  
+- Multiple endpoints inside it  
+- Generate full documentation in one go  
+
+---
+
+### ✅ Approach 2 (Advanced – Later)
+
+- Split each endpoint  
+- Generate docs per API  
+- Combine into structured docs site  
+
+---
+
+## 🧱 STEP 1: Expand Your OpenAPI File
+
+Update your openapi.yaml:
+
+    paths:
+      /users:
+        post:
+          summary: Create user
+          requestBody:
+            required: true
+            content:
+              application/json:
+                schema:
+                  type: object
+                  properties:
+                    name:
+                      type: string
+                    email:
+                      type: string
+
+      /users:
+        get:
+          summary: Get all users
+
+      /users/{id}:
+        get:
+          summary: Get user by ID
+
+---
+
+## ⚠️ Small Fix (Important)
+
+YAML doesn’t allow duplicate keys like `/users` twice.
+
+Correct version:
+
+    paths:
+      /users:
+        post:
+          summary: Create user
+        get:
+          summary: Get all users
+
+      /users/{id}:
+        get:
+          summary: Get user by ID
+
+---
+
+## 🧠 STEP 2: Update Your Prompt (Handle Multiple APIs)
+
+Modify your prompt:
+
+    Act as a senior technical writer.
+
+    Generate complete API documentation for ALL endpoints.
+
+    For EACH endpoint include:
+    - Endpoint & Method
+    - Description
+    - Request Parameters
+    - Request Example (curl + Python)
+    - Response Example
+    - Error Responses
+
+    Structure the output clearly with headings per endpoint.
+
+    OpenAPI Spec:
+    $SPEC
+
+---
+
+## 🧱 STEP 3: Run Script (No change needed)
+
+    ./generate-docs.sh
+
+---
+
+## 📄 Expected Output (docs.md)
+
+Now instead of 1 API, you’ll see:
+
+    POST /users
+    → Create user
+
+    GET /users
+    → Get all users
+
+    GET /users/{id}
+    → Get user by ID
+
+Each endpoint will include:
+- description  
+- examples  
+- responses  
+
+---
+
+## 🔥 What You Just Achieved
+
+    Multi-endpoint API → AI → Full documentation
+
+👉 This is real SaaS documentation workflow
+
+---
+
+## 🧠 STEP 4: Make It Look Professional
+
+Tell AI to:
+
+- Add a Table of Contents at the top  
+- Group endpoints logically  
+- Use consistent formatting  
+
+---
+
+## 🧠 Add This to Prompt
+
+    Also include:
+    - Table of Contents
+    - Section grouping (User APIs, etc.)
+
+---
+
+## 🚀 STEP 5: Real Industry Insight
+
+- OpenAPI files often have 100+ endpoints  
+- Documentation is generated automatically  
+- Technical writers refine, not write from scratch
