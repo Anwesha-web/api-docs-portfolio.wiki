@@ -636,3 +636,7 @@ Update script again:
 - Parse JSON response  
 - Extract useful data  
 - Write to Markdown file
+
+👉 Flow
+
+    API call → JSON response → extract text → save file
