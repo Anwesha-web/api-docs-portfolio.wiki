@@ -878,3 +878,223 @@ Use:
         file.write(text_output)
 
     print("Documentation successfully generated in docs.md")
+
+
+# 🚀 STAGE 7: Multi-Step LLM Workflow (Advanced AI Usage)
+
+## 🎯 Goal
+
+    OpenAPI → AI (draft) → AI (refine) → AI (validate) → docs.md
+
+---
+
+## 🧠 Why Multi-Step?
+
+Single-step AI:
+- Generic output  
+- Inconsistent formatting  
+
+Multi-step AI:
+- Cleaner  
+- Structured  
+- Professional  
+
+---
+
+## 🧱 Full Python Script
+
+    import requests
+    import yaml
+    import os
+
+    API_KEY = os.getenv("OPENAI_API_KEY")
+    url = "https://api.openai.com/v1/responses"
+
+    headers = {
+        "Authorization": f"Bearer {API_KEY}",
+        "Content-Type": "application/json"
+    }
+
+    def call_ai(prompt):
+        data = {
+            "model": "gpt-4.1-mini",
+            "input": prompt
+        }
+        response = requests.post(url, headers=headers, json=data)
+        return response.json()["output"][0]["content"][0]["text"]
+
+    # Step 1: Read OpenAPI
+    with open("openapi.yaml", "r") as file:
+        spec = yaml.safe_load(file)
+
+    spec_text = str(spec)
+
+    # Step 2: Generate draft
+    draft_prompt = f"""
+    Generate API documentation from this OpenAPI spec:
+    {spec_text}
+    """
+    draft = call_ai(draft_prompt)
+
+    # Step 3: Refine output
+    refine_prompt = f"""
+    Improve the following API documentation:
+    - Add proper headings
+    - Format in Markdown
+    - Add examples (curl + Python)
+
+    Content:
+    {draft}
+    """
+    refined = call_ai(refine_prompt)
+
+    # Step 4: Validate output
+    validate_prompt = f"""
+    Check the following API documentation:
+    - Ensure clarity
+    - Ensure no missing sections
+    - Fix any issues
+
+    Content:
+    {refined}
+    """
+    final_output = call_ai(validate_prompt)
+
+    # Step 5: Save
+    with open("docs.md", "w") as f:
+        f.write(final_output)
+
+    print("Multi-step documentation generated!")
+
+---
+
+## 🔥 What You Built
+
+    Multi-step AI pipeline (LLM workflow)
+
+---
+
+# 🚀 STAGE 8: CI/CD + AI Integration (GitHub Actions)
+
+## 🎯 Goal
+
+    Git push → Run Python script → Generate docs → Auto-update repo
+
+---
+
+## 🧱 STEP 1: Initialize Git Repo
+
+    git init
+    git add .
+    git commit -m "initial commit"
+
+Push to GitHub.
+
+---
+
+## 🧱 STEP 2: Create Workflow Folder
+
+    mkdir -p .github/workflows
+
+---
+
+## 🧱 STEP 3: Create Workflow File
+
+    nano .github/workflows/docs.yml
+
+---
+
+## 🧱 STEP 4: Add GitHub Actions Config
+
+    name: Generate API Docs
+
+    on:
+      push:
+        branches:
+          - main
+
+    jobs:
+      generate-docs:
+        runs-on: ubuntu-latest
+
+        steps:
+          - name: Checkout repo
+            uses: actions/checkout@v3
+
+          - name: Setup Python
+            uses: actions/setup-python@v4
+            with:
+              python-version: '3.10'
+
+          - name: Install dependencies
+            run: |
+              pip install requests pyyaml
+
+          - name: Run script
+            run: |
+              python generate_docs.py
+            env:
+              OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+
+          - name: Commit and push docs
+            run: |
+              git config --global user.name "github-actions"
+              git config --global user.email "actions@github.com"
+              git add docs.md
+              git commit -m "Auto-update docs" || echo "No changes"
+              git push
+
+---
+
+## 🧱 STEP 5: Add API Key in GitHub
+
+Go to:
+
+    Repo → Settings → Secrets → Actions
+
+Add:
+
+    OPENAI_API_KEY = sk-xxxx
+
+---
+
+## 🧱 STEP 6: Push Code
+
+    git add .
+    git commit -m "add CI pipeline"
+    git push
+
+---
+
+## 🎯 What Happens Now
+
+    Git push
+        ↓
+    GitHub Actions runs
+        ↓
+    Python script runs
+        ↓
+    docs.md auto-updated
+
+---
+
+## 🔥 What You Built
+
+    Docs-as-Code + AI + CI/CD pipeline
+
+---
+
+## 🧠 Final Outcome
+
+You now have:
+
+- AI-powered documentation generation  
+- Python-based automation  
+- Multi-step LLM workflow  
+- CI/CD integration with GitHub Actions  
+
+---
+
+## 🎯 Interview Summary
+
+> Built an AI-powered documentation pipeline using Python and OpenAPI, implemented multi-step LLM workflows for generating and refining API docs, and automated the process using GitHub Actions for continuous documentation updates.
