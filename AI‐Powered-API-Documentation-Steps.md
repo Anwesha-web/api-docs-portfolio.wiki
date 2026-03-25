@@ -482,3 +482,157 @@ Convert this into:
 - GitHub project  
 - Portfolio-ready README  
 - Resume bullet points
+
+
+# 🚀 STAGE 6: Python for AI Documentation (From Scratch)
+
+## 🎯 Goal
+
+Replace this:
+
+    Bash → AI → docs.md
+
+With:
+
+    Python → AI → docs.md
+
+---
+
+## 🧱 STEP 1: Create New File
+
+Inside your project folder:
+
+    touch generate_docs.py
+
+Open it:
+
+    nano generate_docs.py
+
+---
+
+## 🧱 STEP 2: Your First Python Script (Minimal)
+
+Paste this:
+
+    import requests
+    import json
+
+    url = "https://api.openai.com/v1/responses"
+
+    headers = {
+        "Authorization": "Bearer YOUR_API_KEY",
+        "Content-Type": "application/json"
+    }
+
+    data = {
+        "model": "gpt-4.1-mini",
+        "input": "Write API documentation for POST /users with name and email"
+    }
+
+    response = requests.post(url, headers=headers, json=data)
+
+    print(response.json())
+
+---
+
+## 🧠 Understand This (Very Important)
+
+- requests → Used to call APIs  
+- headers → Authentication (API key)  
+- data → Your prompt  
+- response → AI output  
+
+---
+
+## 🧱 STEP 3: Install requests
+
+    pip install requests
+
+---
+
+## 🧱 STEP 4: Run Script
+
+    python3 generate_docs.py
+
+---
+
+## 🎯 Expected Output
+
+You’ll see:
+
+- JSON response  
+- Inside → "text": "API documentation..."  
+
+---
+
+## 🧠 STEP 5: Extract Only Useful Output
+
+Update your script:
+
+    import requests
+    import json
+
+    url = "https://api.openai.com/v1/responses"
+
+    headers = {
+        "Authorization": "Bearer YOUR_API_KEY",
+        "Content-Type": "application/json"
+    }
+
+    data = {
+        "model": "gpt-4.1-mini",
+        "input": "Write API documentation for POST /users with name and email"
+    }
+
+    response = requests.post(url, headers=headers, json=data)
+
+    result = response.json()
+
+    text_output = result["output"][0]["content"][0]["text"]
+
+    print(text_output)
+
+---
+
+👉 Now you get clean documentation only
+
+---
+
+## 🧱 STEP 6: Save Output to File
+
+Update script again:
+
+    import requests
+    import json
+
+    url = "https://api.openai.com/v1/responses"
+
+    headers = {
+        "Authorization": "Bearer YOUR_API_KEY",
+        "Content-Type": "application/json"
+    }
+
+    data = {
+        "model": "gpt-4.1-mini",
+        "input": "Write API documentation for POST /users with name and email"
+    }
+
+    response = requests.post(url, headers=headers, json=data)
+
+    result = response.json()
+
+    text_output = result["output"][0]["content"][0]["text"]
+
+    with open("docs.md", "w") as file:
+        file.write(text_output)
+
+    print("Documentation saved to docs.md")
+
+---
+
+## 🎯 What You Just Learned
+
+- Call AI using Python  
+- Parse JSON response  
+- Extract useful data  
+- Write to Markdown file
