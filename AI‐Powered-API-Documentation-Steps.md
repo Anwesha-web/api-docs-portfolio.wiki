@@ -640,3 +640,160 @@ Update script again:
 👉 Flow
 
     API call → JSON response → extract text → save file
+
+
+
+# 🚀 STAGE 7: Read openapi.yaml in Python + Send to AI
+
+👉 This is where you fully replace Bash and become job-ready.
+
+---
+
+## 🎯 Goal
+
+    openapi.yaml → Python → AI → docs.md
+
+---
+
+## 🧱 STEP 1: Install Required Library
+
+You need a YAML parser:
+
+    pip install pyyaml
+
+---
+
+## 🧱 STEP 2: Update Your Python Script
+
+Open your file:
+
+    nano generate_docs.py
+
+Replace everything with this:
+
+    import requests
+    import yaml
+
+    # Step 1: Read OpenAPI file
+    with open("openapi.yaml", "r") as file:
+        spec = yaml.safe_load(file)
+
+    # Convert YAML to string (for AI input)
+    spec_text = str(spec)
+
+    # Step 2: Setup API request
+    url = "https://api.openai.com/v1/responses"
+
+    headers = {
+        "Authorization": "Bearer YOUR_API_KEY",
+        "Content-Type": "application/json"
+    }
+
+    prompt = f"""
+    Act as a senior technical writer.
+
+    Generate API documentation for all endpoints with:
+    - Description
+    - Request parameters
+    - Examples (curl + Python)
+    - Response
+    - Error cases
+
+    OpenAPI Spec:
+    {spec_text}
+    """
+
+    data = {
+        "model": "gpt-4.1-mini",
+        "input": prompt
+    }
+
+    # Step 3: Call AI
+    response = requests.post(url, headers=headers, json=data)
+
+    result = response.json()
+
+    # Step 4: Extract output
+    text_output = result["output"][0]["content"][0]["text"]
+
+    # Step 5: Save to file
+    with open("docs.md", "w") as file:
+        file.write(text_output)
+
+    print("Documentation generated in docs.md")
+
+---
+
+## 🧠 Understand What Changed
+
+### ✅ New: yaml.safe_load
+
+    spec = yaml.safe_load(file)
+
+👉 Converts YAML → Python dictionary
+
+---
+
+### ✅ New: spec_text = str(spec)
+
+👉 Converts dictionary → text for AI
+
+---
+
+### ✅ Prompt is now dynamic
+
+Instead of:
+
+    "Write API docs..."
+
+👉 You send actual API spec
+
+---
+
+## 🧱 STEP 3: Run Script
+
+    python3 generate_docs.py
+
+---
+
+## 📄 Output
+
+    docs.md
+
+Now contains:
+
+- All endpoints  
+- Structured documentation  
+- AI-generated content  
+
+---
+
+## 🔥 What You Just Achieved
+
+    OpenAPI → Python → AI → Documentation
+
+👉 This is exactly what your CV claims
+
+---
+
+## ⚠️ Small Improvement (Optional but Better)
+
+Instead of:
+
+    str(spec)
+
+Use:
+
+    import json
+    spec_text = json.dumps(spec, indent=2)
+
+👉 Cleaner input → better output
+
+---
+
+## 🎯 Your Task
+
+- Install pyyaml  
+- Update script  
+- Run it  
+- Check docs.md
