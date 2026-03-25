@@ -797,3 +797,84 @@ Use:
 - Update script  
 - Run it  
 - Check docs.md
+
+# 🐍 Final Python Script: AI-Powered API Documentation Generator
+
+    import requests
+    import yaml
+    import os
+
+    # Step 1: Check if OpenAPI file exists
+    if not os.path.exists("openapi.yaml"):
+        print("Error: openapi.yaml not found")
+        exit()
+
+    # Step 2: Read OpenAPI file
+    with open("openapi.yaml", "r") as file:
+        spec = yaml.safe_load(file)
+
+    # Convert YAML to string
+    spec_text = str(spec)
+
+    # Step 3: Get API Key from environment
+    API_KEY = os.getenv("OPENAI_API_KEY")
+
+    if not API_KEY:
+        print("Error: OPENAI_API_KEY not set")
+        exit()
+
+    # Step 4: Setup API request
+    url = "https://api.openai.com/v1/responses"
+
+    headers = {
+        "Authorization": f"Bearer {API_KEY}",
+        "Content-Type": "application/json"
+    }
+
+    prompt = f"""
+    Act as a senior technical writer.
+
+    Generate API documentation for all endpoints with:
+    - Description
+    - Request parameters
+    - Examples (curl + Python)
+    - Response
+    - Error cases
+
+    OpenAPI Spec:
+    {spec_text}
+    """
+
+    data = {
+        "model": "gpt-4.1-mini",
+        "input": prompt
+    }
+
+    # Step 5: Call AI API
+    response = requests.post(url, headers=headers, json=data)
+
+    if response.status_code != 200:
+        print("Error calling API:")
+        print(response.text)
+        exit()
+
+    # Step 6: Parse response safely
+    try:
+        result = response.json()
+    except:
+        print("Error parsing response")
+        exit()
+
+    # Step 7: Extract output safely
+    try:
+        text_output = result["output"][0]["content"][0]["text"]
+    except:
+        print("Unexpected response format")
+        print(result)
+        exit()
+
+    # Step 8: Save to Markdown file
+    with open("docs.md", "w") as file:
+        file.write(text_output)
+
+    print("Documentation successfully generated in docs.md")
