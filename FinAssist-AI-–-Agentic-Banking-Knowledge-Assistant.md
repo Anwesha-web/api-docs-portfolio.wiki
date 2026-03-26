@@ -255,16 +255,3 @@ FinAssist AI demonstrates:
 - Production-ready AI system design  
 
 ---
-
-## ⭐ Interview Tip
-
-If asked:
-
-“What did you document for Vertex AI?”
-
-Answer:
-
-- Documented LLM usage, prompt engineering, and API integrations  
-- Designed RAG workflow documentation with embeddings and retrieval  
-- Covered limitations like hallucination and mitigation strategies  
-- Defined best practices for scalable AI systems
