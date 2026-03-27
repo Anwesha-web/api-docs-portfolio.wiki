@@ -31,6 +31,7 @@
 - [Vertex AI - Model Tuning – Developer Guide](Vertex-AI---Model-Tuning-–-Developer-Guide)
 - [FinAssist AI – Agentic Banking Knowledge Assistant](FinAssist-AI-–-Agentic-Banking-Knowledge-Assistant)
 - [SmartLoan AI Risk Scoring Service API Doc](SmartLoan-AI-Risk-Scoring-Service-API-Doc)
+- [AI-generated API doc vs Real (Corrected) Doc](AI---generated-API-doc-vs-Real-(-Corrected-)-Doc-)
 
 
 ### Devops Documentation
