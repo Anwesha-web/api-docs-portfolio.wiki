@@ -24,6 +24,7 @@
 
 ### GenAI Documentation 
 - [Vertex AI – LLM & RAG Documentation Guide](Vertex-AI-–-LLM-&-RAG-Documentation-Guide)
+- [Vertex AI Model Deployment Guide](Vertex-AI-Model-Deployment-Guide)
 - [SARA – Smart AI Response Assistant](SARA-–-Smart-AI-Response-Assistant)
 - [Vertex AI Text Generation API – Developer Guide](Vertex-AI-Text-Generation-API-–-Developer-Guide)
 - [Vertex AI Model Tuning – Developer Guide](Vertex-AI-Model-Tuning-–-Developer-Guide)
