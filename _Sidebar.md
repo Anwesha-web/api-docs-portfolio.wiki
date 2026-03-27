@@ -24,13 +24,6 @@
 
 ### GenAI Documentation 
 
-
-  - AI Model & Prompt Documentation
-  - AI API Documentation
-  - AI Deployment & Platform (Vertex AI)
-  - AI Applications / Use Cases
-  - AI Safety & Limitations
-
 - [Vertex AI – LLM & RAG Documentation Guide](Vertex-AI-–-LLM-&-RAG-Documentation-Guide)
 - [Vertex AI – Model Deployment Guide](Vertex-AI-–-Model-Deployment-Guide)
 - [SARA – Smart AI Response Assistant](SARA-–-Smart-AI-Response-Assistant)
