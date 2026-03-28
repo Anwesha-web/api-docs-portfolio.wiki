@@ -29,6 +29,7 @@
 - [SARA – Smart AI Response Assistant](SARA-–-Smart-AI-Response-Assistant)
 - [FinAssist AI – Agentic Banking Knowledge Assistant](FinAssist-AI-–-Agentic-Banking-Knowledge-Assistant)
 - [AI-generated API doc vs Real (Corrected) Doc](AI---generated-API-doc-vs-Real-(-Corrected-)-Doc-)
+- [SmartAssist AI – Product Documentation](SmartAssist-AI-–-Product-Documentation)
 - [SmartAssist AI – API Documentation](SmartAssist-AI-–-API-Documentation)
 - [SmartAssist AI – Model Deployment Guide](SmartAssist-AI-–-Model-Deployment-Guide)
 - [SmartAssist AI – Model & Prompt Documentation](SmartAssist-AI-–-Model-&-Prompt-Documentation)
