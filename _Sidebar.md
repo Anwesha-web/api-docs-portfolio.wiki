@@ -27,8 +27,6 @@
 - [SmartLoan AI Risk Scoring Service API Doc](SmartLoan-AI-Risk-Scoring-Service-API-Doc)
 - [Vertex AI – Model Deployment Guide](Vertex-AI-–-Model-Deployment-Guide)
 - [SARA – Smart AI Response Assistant](SARA-–-Smart-AI-Response-Assistant)
-- [Vertex AI Text Generation API – Developer Guide](Vertex-AI-Text-Generation-API-–-Developer-Guide)
-- [Vertex AI - Model Tuning – Developer Guide](Vertex-AI---Model-Tuning-–-Developer-Guide)
 - [FinAssist AI – Agentic Banking Knowledge Assistant](FinAssist-AI-–-Agentic-Banking-Knowledge-Assistant)
 - [AI-generated API doc vs Real (Corrected) Doc](AI---generated-API-doc-vs-Real-(-Corrected-)-Doc-)
 - [Vertex AI – LLM & RAG Documentation Guide](Vertex-AI-–-LLM-&-RAG-Documentation-Guide)
