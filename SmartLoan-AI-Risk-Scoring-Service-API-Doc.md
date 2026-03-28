@@ -158,3 +158,15 @@ Content-Type: application/json
 ## 14. Support
 - Team: Cloud AI Platform Team  
 - Email: support@bankai.example.com
+
+## 15. Model Deployment Reference
+
+This API is powered by a model deployed using Vertex AI.
+
+Refer to:
+👉 Vertex AI Model Deployment Guide
+
+Details:
+- Model Name: credit-risk-model
+- Endpoint ID: <endpoint_id>
+- Region: us-central1
