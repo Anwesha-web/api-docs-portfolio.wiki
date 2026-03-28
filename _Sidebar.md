@@ -30,6 +30,8 @@
 - [FinAssist AI – Agentic Banking Knowledge Assistant](FinAssist-AI-–-Agentic-Banking-Knowledge-Assistant)
 - [AI-generated API doc vs Real (Corrected) Doc](AI---generated-API-doc-vs-Real-(-Corrected-)-Doc-)
 - [SmartAssist AI – API Documentation](SmartAssist-AI-–-API-Documentation)
+- [SmartAssist AI – Model Deployment Guide](SmartAssist-AI-–-Model-Deployment-Guide)
+- [SmartAssist AI – Model & Prompt Documentation](SmartAssist-AI-–-Model-&-Prompt-Documentation)
 - [Vertex AI – LLM & RAG Documentation Guide](Vertex-AI-–-LLM-&-RAG-Documentation-Guide)
 
 
