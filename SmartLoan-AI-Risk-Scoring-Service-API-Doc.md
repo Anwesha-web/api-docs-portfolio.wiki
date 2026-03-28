@@ -165,8 +165,3 @@ This API is powered by a model deployed using Vertex AI.
 
 Refer to:
 👉 Vertex AI Model Deployment Guide
-
-Details:
-- Model Name: credit-risk-model
-- Endpoint ID: <endpoint_id>
-- Region: us-central1
