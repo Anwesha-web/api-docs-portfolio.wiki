@@ -22,7 +22,7 @@
 - [Create User SDK Documentation](Create-User-SDK-Documentation)
 
 
-### Cloud AI & Gen AI Documentation 
+### Cloud AI & Gen⁹AI Documentation 
 
 - [SmartLoan AI Risk Scoring Service API Doc](SmartLoan-AI-Risk-Scoring-Service-API-Doc)
 - [Vertex AI – Model Deployment Guide](Vertex-AI-–-Model-Deployment-Guide)
