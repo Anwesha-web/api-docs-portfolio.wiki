@@ -26,6 +26,7 @@
 
 - [SmartLoan AI Risk Scoring Service API Doc](SmartLoan-AI-Risk-Scoring-Service-API-Doc)
 - [Vertex AI – Model Deployment Guide](Vertex-AI-–-Model-Deployment-Guide)
+- [BankGenie AI – GenAI Product Documentation](BankGenie-AI-–-GenAI-Product-Documentation)
 - [SARA – Smart AI Response Assistant](SARA-–-Smart-AI-Response-Assistant)
 - [FinAssist AI – Agentic Banking Knowledge Assistant](FinAssist-AI-–-Agentic-Banking-Knowledge-Assistant)
 - [AI-generated API doc vs Real (Corrected) Doc](AI---generated-API-doc-vs-Real-(-Corrected-)-Doc-)
