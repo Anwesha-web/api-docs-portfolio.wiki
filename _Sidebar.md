@@ -45,4 +45,4 @@
 
 ### Runbooks
 - [NimbusCore Platform — Runbook Documentation](NimbusCore-Platform-—-Runbook-Documentation)
-- [Troubleshooting: High CPU Usage](Troubleshooting:-High-CPU-Usage)
+- [Troubleshooting: High CPU Usage](Troubleshooting-:-High-CPU-Usage)
