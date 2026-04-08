@@ -29,6 +29,7 @@
 - [BankGenie AI – GenAI Product Documentation](BankGenie-AI-–-GenAI-Product-Documentation)
 - [FraudLens AI – GenAI CloudAI ML Product Documentation ( Fraud Detection Platform )](FraudLens-AI-–-GenAI-CloudAI-ML-Product-Documentation-(-Fraud-Detection-Platform-))
 - [SARA – Smart AI Response Assistant](SARA-–-Smart-AI-Response-Assistant)
+- [IntelliCart AI – API, Kubernetes, Linux & ML Platform Documentation](IntelliCart-AI-–-API,-Kubernetes,-Linux-&-ML-Platform-Documentation)
 - [FinAssist AI – Agentic Banking Knowledge Assistant](FinAssist-AI-–-Agentic-Banking-Knowledge-Assistant)
 - [AI-generated API doc vs Real (Corrected) Doc](AI---generated-API-doc-vs-Real-(-Corrected-)-Doc-)
 - [SmartAssist AI – Product Documentation](SmartAssist-AI-–-Product-Documentation)
